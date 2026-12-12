@@ -17,6 +17,7 @@
 
 **十二月**
 
+- 20261212期：[人工智能的密码学突破既带来了危险，也带来了机遇[AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity]](docs/AIToBoxWeeklyNews_20261212.md)
 - 20261205期：[人工智能攻克数学头条难题，接下来将走向何方？[AI has helped crack the No. 1 problem in math. What now?]](docs/AIToBoxWeeklyNews_20261205.md)
 
 **十一月**
