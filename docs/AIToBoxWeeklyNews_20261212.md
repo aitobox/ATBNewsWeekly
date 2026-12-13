@@ -93,12 +93,12 @@ BeardStyles 用自拍预览具体的胡须或髭须造型，方便修剪前比�
 - **体验地址**
 
 
-[虚构开发者示例](https://fangnster.github.io/applymentor/?lang=zh&case=developer#/demo/discover) · [本机安装与源码](https://github.com/fangnster/applymentor/blob/main/README.zh-CN.md)
+[虚构开发者示例](https://fangnster.github.io/applymentor/?lang=zh#/demo-recruit/role/inference) · [本机安装与源码](https://github.com/fangnster/applymentor/blob/main/README.zh-CN.md)
 
 - **配图**
 
 
-![千里策中文工作台](https://raw.githubusercontent.com/fangnster/applymentor/main/docs/preview-zh.png)
+![千里策中文工作台](https://raw.githubusercontent.com/fangnster/applymentor/main/public/recruiter-zh.png)
 
 **投稿链接**: https://github.com/aitobox/newsweekly/issues/148
 
