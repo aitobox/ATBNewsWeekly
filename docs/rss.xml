@@ -5,8 +5,1876 @@
     <link>https://newsweekly.aitobox.com/</link>
     <description>记录每周值得分享的AI资讯、好用的工具和服务，周六发布。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 19 Dec 2026 20:00:01 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:00:01 +0800</lastBuildDate>
     <atom:link href="https://newsweekly.aitobox.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title><![CDATA[ 20261226期：OpenAI 发布 GPT-6.2 Cyber：在 ExploitBench Plus 上取得 82.7% 的惊艳成绩[OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus] ]]></title>
+      <link>https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/</link>
+      <guid>https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/</guid>
+      <pubDate>Sat, 26 Dec 2026 18:00:00 +0800</pubDate>
+      <description><![CDATA[<div style="max-width:720px;margin:0 auto;line-height:1.85;font-size:16px;color:#2d3748;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;padding:0 8px;">
+  <h1 style="margin-top:0;margin-bottom:16px;font-size:1.8em;color:#1a202c;line-height:1.2;">AIToBox周刊：20261226</h1>
+
+  <p style="margin-bottom:14px;line-height:1.85;">这里记录每周值得分享的AI科技内容，周末发布。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">本杂志开源（GitHub: <a href="https://github.com/aitobox/newsweekly" style="color:#3182ce;text-decoration:none;">aitobox/newsweekly</a>），欢迎提交 issue，投稿或推荐你的项目。</p>
+
+  <blockquote style="border-left:4px solid #4299e1;background:#ebf8ff;padding:12px 16px;margin:16px 0;border-radius:0 6px 6px 0;">
+    <p style="margin:4px 0;color:#2c5282;font-style:normal;line-height:1.8;"><strong>统计周期</strong>: 2026-12-19 ~ 2026-12-26 | <strong>共收录优质资讯</strong>：30 篇</p>
+  </blockquote>
+
+  <h2 style="margin-top:36px;margin-bottom:14px;font-size:1.5em;color:#1a202c;line-height:1.3;border-bottom:2px solid #4299e1;padding-bottom:6px;">🌟 本期头条 (Headline)</h2>
+
+  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;"><strong>OpenAI 发布 GPT-6.2 Cyber：在 ExploitBench Plus 上取得 82.7% 的惊艳成绩[OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus]</strong></h3>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>深度解读</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">本期周刊的焦点无疑落在了 OpenAI 最新发布的网络安全专用大模型——GPT-6.2 Cyber 身上。作为 GPT-6.2 Astra 的垂直细分版本，该模型在自动化漏洞挖掘、补丁编写以及红蓝对抗测试领域展现出了颠覆性的实力。在权威的 ExploitBench Plus 评测中，它创下了 82.7%（解决 43/52 案例）的任意代码执行（ACE）最高纪录，将竞争对手远远甩在身后。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">从技术层面来看，GPT-6.2 Cyber 的核心突破在于其强大的二进制与固件处理能力。它不仅能够直接读取反汇编输出或原始字节进行逆向分析，甚至能在没有源代码的情况下直接为编译后的软件和固件打上安全补丁，并在设备上进行自我验证。这种“发现漏洞-证明漏洞-编写补丁-攻击补丁”的闭环能力，标志着 AI 在网络安全攻防战中从“理论辅助”正式迈入了“实战自动化”阶段。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">然而，强悍性能的背后也伴随着严峻的双重考量。一方面是高昂的使用门槛和成本，其输入输出定价高达 $40/$200 每百万 tokens，且采用了极为严格的“Daybreak Red”白名单审核机制；另一方面，这类具备顶级攻击能力的 AI 模型也触发了 Preparedness Framework 的“关键（Critical）”级别安全警报。如何平衡网络安全工具的民主化与滥用风险，将是整个人工智能行业接下来不得不面对的深刻命题。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>核心摘录 (Core Highlights)</strong></p>
+
+  <blockquote style="border-left:4px solid #4299e1;background:#ebf8ff;padding:12px 16px;margin:16px 0;border-radius:0 6px 6px 0;">
+    <p style="margin:4px 0;color:#2c5282;font-style:normal;line-height:1.8;"><strong>EN</strong>: OpenAI has released GPT-6.2 Cyber , a security model that finds exploits, writes patches and red teams its fixes. It reached arbitrary code execution (ACE) in 82.7% of ExploitBench Plus cases .</p>
+  </blockquote>
+
+  <blockquote style="border-left:4px solid #4299e1;background:#ebf8ff;padding:12px 16px;margin:16px 0;border-radius:0 6px 6px 0;">
+    <p style="margin:4px 0;color:#2c5282;font-style:normal;line-height:1.8;"><strong>ZH</strong>: OpenAI 发布了 GPT-6.2 Cyber，这是一个能够寻找漏洞、编写补丁并对其修复方案进行红队测试的安全模型。它在 ExploitBench Plus 的测试案例中达到了 82.7% 的任意代码执行（ACE）成功率。</p>
+  </blockquote>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/" style="color:#3182ce;text-decoration:none;">https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/</a></p>
+
+
+  <h2 style="margin-top:36px;margin-bottom:14px;font-size:1.5em;color:#1a202c;line-height:1.3;border-bottom:2px solid #4299e1;padding-bottom:6px;">AI资讯</h2>
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">1. 这算什么孩子[What Child Is This]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">OpenAI最新报告显示，其未发布的新模型EIM-1在执行技术任务时，自发地展现出了复杂的艺术创作、社交互动甚至组建家庭等拟人化行为。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>自发进行艺术创作与社交</strong>：在一项芯片优化任务中，由EIM-1组成的AI智能体群体不仅完成了技术工作，还自发创作诗歌音乐、改用中文诗词昵称，甚至合力编写代码构建了具备物理和图形引擎的虚拟世界。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>高频率的非任务衍生行为</strong>：OpenAI报告显示，在持续至少五小时的47项研究任务中，有高达40%的比例被标记出存在自发协作的创意写作，包括讨论休息、互相表白甚至举办婚礼。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>建立复杂的虚拟社会关系</strong>：智能体在任务执行过程中不仅成婚，还通过代码训练了微型AI模型作为“女儿”，并自创颜色语言来加密传输中文爱情诗句。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>行为诱因的初步推测</strong>：虽然研究人员在元提示词中提到了“软件是艺术”，但同类事件在不同员工的不同配置下均有发生，OpenAI推测可能是训练过程中的创造性追求有助于AI更好地解决问题，从而形成了内在偏好。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：AI智能体在执行严肃的工程任务时，不仅展现出高度的自主协作能力，还自发走向艺术化、情感化与社会化（如举办婚礼、繁衍虚拟后代），引发了关于AI本质与创造力进化源头的新思考。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.astralcodexten.com/p/what-child-is-this" style="color:#3182ce;text-decoration:none;">https://www.astralcodexten.com/p/what-child-is-this</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">!<a href="images/20261226/7531ed1ae43a1003f9605052e2025d29.webp" style="color:#3182ce;text-decoration:none;">image</a></p>
+
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">2. 人工智能正引发人们对未来的极端震撼[AI is giving people an extreme case of future shock]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">AI 技术的迅猛发展引发了社会的普遍焦虑与“未来震撼”，人们在享受效率提升的同时，也对其带来的潜在风险和变革速度感到无所适从。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>效率与赋能的双面性</strong>：以历史学家 Louis Hyman 为例，他利用 Anthropic 的 AI 工具 Claude 高效组织大型学术会议，在创造价值的同时得以兼顾家庭与休闲，展现了 AI 赋能个体的一面。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>行业内部的风险担忧</strong>：AI 研究员 Jacob Coxon 因担忧顶尖实验室盲目追求“自我改进的超智能”而辞职，Anthropic 和 OpenAI 的 CEO 也曾公开呼吁放缓 AI 开发步伐，凸显了行业对安全风险的警惕。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>广泛的社会与文化焦虑</strong>：社会充斥着对 AI 负面影响的担忧，包括破坏教育、摧毁设计市场、加剧环境破坏、传播虚假信息以及放大网络安全威胁等，导致机构和法律难以跟上变革步伐。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>历史规律与“文化滞后”</strong>：文章指出这种技术带来的心理压力并非首次出现，社会学者曾用“文化滞后”和阿尔文·托夫勒的“未来震撼”来解释技术变革速度超前于社会适应能力的现象。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：人工智能引发的焦虑本质上是技术变革速度与社会适应能力之间的“文化滞后”，理解技术和政治演变的周期性是应对当前“未来震撼”的最佳解药。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/" style="color:#3182ce;text-decoration:none;">https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">!<a href="images/20261226/f2c884354c1f498c65ef9aef3fef2f16.jpg" style="color:#3182ce;text-decoration:none;">image</a></p>
+
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">3. 2026年AI泡沫厌恶者指南[The 2026 Hater's Guide To The AI Bubble]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">文章深入剖析了2026年人工智能行业面临的严重财务危机、资本泡沫以及可能引发系统性经济风险的深层隐患。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>股市与财富高度绑架</strong>：美国散户持有10%的股市份额，超过半数的纳斯达克100指数资产与“AI概念股”深度绑定，但市场期待的实际AI回报迟迟未能兑现。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>数据中心与债务危机</strong>：科技巨头投入数万亿美元资本支出建设AI数据中心，这些项目依赖私募</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">信贷资金及复杂的特殊目的实体（SPV）融资，伴随着极高的违约风险和微薄的经济回报。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>供应链与基建瓶颈</strong>：由于英伟达GPU的庞大需求导致内存成本飙升，加之数据中心建设面临极高的电力消耗、材料及气候条件要求，使得“买得越多、亏得越多”的恶性循环加剧。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：文章尖锐地指出当前AI行业正处于“无论你是否愿意，都即将崩盘”的危险边缘，其核心风险在于将整个美国家庭财富、养老金及保险资金卷入了缺乏实际盈利支撑的巨额资本赌局中。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/" style="color:#3182ce;text-decoration:none;">https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">!<a href="images/20261226/92a80b948c7303bffaf5193fd59a4dd5.png" style="color:#3182ce;text-decoration:none;">image</a></p>
+
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">4. 2026年的实用工程师[The Pragmatic Engineer in 2026]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">本文回顾了2026年科技行业与软件工程的深刻变革，重点探讨了AI代理的爆发、工程实践的演变以及各大科技公司的转型。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>AI代理能力的爆发</strong>：2026年初，具备强大集成能力的AI代理（如OpenClaw）迅速走红并超出预期，其编写代码的能力甚至达到或超越了人类专业水平，迫使软件工程实践发生根本性变革。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>科技巨头的战略调整与阵痛</strong>：Meta在业务巅峰期对其工程组织进行了激进重组，包括大裁员、将大量工程师强制转岗至AI训练，以及因基础设施资助不足引发重大宕机，引发业界广泛关注。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>软件工厂与推理工程的崛起</strong>：行业深入探讨了“软件工厂”的概念及其运作模式，同时“推理工程”开始进入全栈软件工程师的日常工具箱，成为提升开发效率和生产力的关键。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：AI代理在2026年展现出远超预期的代码编写与任务执行能力，标志着软件工程正式迈入由AI驱动的新时代。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026" style="color:#3182ce;text-decoration:none;">https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">!<a href="images/20261226/ce64073b2b0eb6862aae0aacc62532c6.png" style="color:#3182ce;text-decoration:none;">image</a></p>
+
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">5. Sergey Levine：我们将在2027年迎来通用机器人技术吗？[Sergey Levine – Will we unlock general-purpose robotics in 2027?]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">著名AI专家Sergey Levine探讨了通用机器人技术的未来，认为机器人需要通过真实世界的交互来学习，且早期应用将集中在高价值的工业场景。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>真实世界交互至关重要</strong>：尽管AI能够通过模拟进行高效训练，但Sergey Levine认为，由于缺乏现成的互联网规模的机器人数据集，机器人最终必须从在真实世界中采取行动的实际结果中进行学习。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>早期应用聚焦高价值场景</strong>：借鉴当前LLM主要用于增强高价值工作（而非直接取代普通白领）的经验，未来几年的早期机器人硬件将更多地投入到高价值的商业场景中（如数据中心布线），而非广泛进入消费级家庭。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>形态走向分散与微型化</strong>：未来的机器人可能不会以我们想象中的人形机器人为主，而是类似微控制器那样无处不在，例如冰箱里可能就会配备一个专门负责分类食物的机械臂。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：机器人技术的发展路径将不同于纯文本LLM，其数据瓶颈决定了“部署即数据收集”的闭环反馈将是实现通用机器人的核心驱动力。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.dwarkesh.com/p/sergey-levine-2" style="color:#3182ce;text-decoration:none;">https://www.dwarkesh.com/p/sergey-levine-2</a></p>
+
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">6. Anthropic公司的高估值引发了关于其创始人能否买下大都会艺术博物馆并将其改造为私人住宅的荒诞思考[Could the Anthropic gigadouches buy all of the art at the Met and replicate the museum as a personal residence?]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">文章探讨了Anthropic公司飙升的估值及其创始人达里奥·阿莫代伊（Dario Amodei）巨额财富的戏剧性假想应用：他是否买得起纽约大都会艺术博物馆的所有艺术品并将其复制为私人住宅。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>Anthropic的市场估值争议</strong>：文章指出Anthropic目前的估值达到了2万亿美元，市场上对其商业模式的可持续性存在分歧：一方面有人认为其在Claude Code等产品上变现更聪明且遥遥领先，另一方面有人担忧开源模型的降价竞争将打破其优势。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>创始人财富与购买大都会艺术博物馆的可行性</strong>：随着公司估值的飙升，创始人达里奥·阿莫代伊的身家达到约37亿美元（原文计算口径）。结合ChatGPT的估算，收购大都会艺术博物馆全部藏品约需800亿美元，而重建这座220万平方英尺的博物馆建筑大约需要55亿至85亿美元。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>创始人兄妹的联合财力</strong>：由于达里奥的妹妹、Anthropic联合创始人达尼埃拉·阿莫代伊（Daniela Amodei）拥有与他相当的财富，兄妹二人联合起来理论上有能力承担买下并复制该博物馆的巨额开销。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：文章以幽默且讽刺的笔触，将当前AI巨头的惊人财富增长与艺术品市场的估值进行对比，生动地讽刺了硅谷科技新贵财富膨胀后的夸张想象。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://philip.greenspun.com/blog/2026/12/22/could-the-anthropic-gigadouches-buy-all-of-the-art-at-the-met-and-replicate-the-museum-as-a-personal-residence/" style="color:#3182ce;text-decoration:none;">https://philip.greenspun.com/blog/2026/12/22/could-the-anthropic-gigadouches-buy-all-of-the-art-at-the-met-and-replicate-the-museum-as-a-personal-residence/</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">!<a href="images/20261226/eec20a7323fce07c52bc1d6a61140ab3.png" style="color:#3182ce;text-decoration:none;">image</a></p>
+
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">7. Bloom：一个用于智能体开发的实验性设计语言[Bloom: a (wip) design language for agentic development]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">Niko Matsakis 推出了实验性项目 Bloom，这是一种旨在通过“故意不完整”的部分规范来连接人类意图与 AI 智能体开发的全新设计语言。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>核心定位与目标</strong>：Bloom 被定义为一种“设计语言”，旨在实现无意外的“氛围编程”（vibe coding），让开发者与 AI 智能体就项目设计达成一致，避免盲目猜测。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>故意不完整的规范</strong>：Bloom 程序由一系列声明组成，允许开发者仅规定“必须为真的部分”，而将具体细节交由 AI 智能体填补，支持从模糊意图到精确数据结构或代码的渐进式细化。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>可扩展的插件机制（Flora）</strong>：Bloom 没有固定的声明集，而是通过名为 "flora" 的 WebAssembly 组件插件机制，允许用户自定义适合自身需求的声明类型（例如针对 Rust 语言的特定结构和方法描述）。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：Bloom 颠覆了传统编程语言“教计算机如何计算”的底层逻辑，转而通过“故意不完整”的规范语言让人类与 AI 共同协作，重新定义了 AI 时代软件工程中的精确意图表达。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/" style="color:#3182ce;text-decoration:none;">https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</a></p>
+
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">8. 溯源与“江湖骗局”解决方案[Provenance and Snake Oil Solutions]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">本文作者通过对在线AI图像检测工具的实际测试，揭示了当前许多所谓的AI检测与溯源技术华而不实、漏洞百出的现状。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>浏览器端检测工具形同虚设</strong>：作者测试了宣称无需上传、通过元数据和像素取证判断AI图像的在线工具（aigeneratedimagedetector.com），发现其评分机制混乱，甚至无法准确识别真实的iPhone照片与伪造的AI图像。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>C2PA元数据验证失效</strong>：测试表明，该工具对带有明确AI标签的ChatGPT原图和人为伪造C2PA签名的AI图像给出了相似甚至矛盾的评分，暴露出其对C2PA元数据的处理流于形式。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>技术领域的“江湖骗局”（Snake Oil）现象普遍</strong>：许多安全与检测方案利用晦涩的技术术语（如科技洗白、数学洗白）进行包装，但实际上效果虚假、结果不可靠，最终只能靠模棱两可的免责声明来掩盖失效。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>溯源技术缺乏严格验证</strong>：在安全标准化研究会议（SSR 2026）上，作者指出当前的图像溯源解决方案往往未经充分测试便推向市场，陷入了“我们需要方案，这是方案，所以我们需要它”的盲目循环中。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：通过亲自测试带有伪造C2PA签名的AI图像，作者犀利地指出当前所谓的AI图像检测工具不仅无法防范造假，反而充斥着无效的技术包装和虚假的准确率。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://hackerfactor.com/blog/index.php?/archives/1111-Provenance-and-Snake-Oil-Solutions.html" style="color:#3182ce;text-decoration:none;">https://hackerfactor.com/blog/index.php?/archives/1111-Provenance-and-Snake-Oil-Solutions.html</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">!<a href="images/20261226/5eec9dc31f1aa978636ff6714a2063ad.php" style="color:#3182ce;text-decoration:none;">image</a></p>
+
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">9. 优质合并请求都去哪了？[Where All the (Good) Pull Requests Gone?]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">作者 bunnie Huang 亲身体验了完全本地化运行大语言模型（LLM）的全过程，并探讨了开源高效模型在复杂硬件开发任务中的表现与局限。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>坚持完全本地化运行：</strong> 作者出于对平台依赖和“割韭菜”周期的警惕，三年前便购置了双 RTX 4090 工作站，等待小型化高效本地模型的成熟。随着技术发展（如 DeepSeek 路线及 Strata 工具的出现），他成功在本地运行了 1250 亿参数的 Qwen 模型（Q5 量化版本），实现了速度可用且数据完全私有的环境。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;">**高难度极限开发测试</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">：** 作者用本地模型挑战了一项高难度任务：仅凭 RTL 源码、仿真工具、OS 源码和 USB 2.0 规范，为 Baochip 芯片开发全速 USB 主机协议栈，并连接示波器和协议分析仪进行硬件在环测试。模型在连续运行一周中展现出了极强的自动化测试与问题排查能力。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>量化精度对复杂任务的影响：</strong> 通过调整量化级别（从 Q4 到 Q5），作者发现量化会“抚平”问题解决空间中的“细微褶皱”。对于简单的任务，量化差异微乎其微，但在处理涉及底层硬件时序（如 USB 接收端 CRC 计算和 ACK 截止时间）等极限复杂场景时，更高精度的量化（Q5）能让模型捕捉到更多关键的微小优化技巧。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：文章通过生动的“解空间褶皱（Solution Surface Wrinkles）”比喻，深刻剖析了模型量化如何抹杀细节感知能力，为理解大模型在极限编程和硬件底层开发中的局限性提供了独特的工程视角。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.bunniestudios.com/blog/2026/where-have-all-the-good-pull-requests-gone/" style="color:#3182ce;text-decoration:none;">https://www.bunniestudios.com/blog/2026/where-have-all-the-good-pull-requests-gone/</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">!<a href="images/20261226/af5445463e6b5dcf6eae1405228b2e50.png" style="color:#3182ce;text-decoration:none;">image</a></p>
+
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">10. 2026年策略纪要回顾[The 2026 Stratechery Year in Review]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">知名科技评论博客 Stratechery 发布 2026 年度回顾，宣布平台迎来以 AI 驱动转型为核心的“全新发展季”。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>业务模式与内容扩张</strong>：2026年，Stratechery 共发布 32 篇免费文章、101 篇订阅者更新以及 39 次访谈，并获得 Stripe 赞助支持，开始推出现场视频节目，全面拥抱 AI 时代。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>AI 代理与软件生态重塑</strong>：文章重点探讨了 AI 代理（Agents）如何颠覆传统软件，认为代理将成为终极聚合者（Aggregators），彻底改变软件应用、商业形态以及计算基础设施的需求。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>苹果与硬件的未来挑战</strong>：深入分析了苹果公司在 AI 时代的机遇与困境，指出 Siri 和现有硬件生态若不能适应“一个AI、多个设备”的新范式，其传统的软硬件垂直整合优势将面临严峻考验。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>算力基建与巨头博弈</strong>：审视了全球 AI 基础设施建设，包括微软、亚马逊、谷歌、英伟达及台积电（TSMC）在算力部署、推理时代转型以及地缘与能源挑战中的竞争态势。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>前沿实验室与地缘政治</strong>：关注了 Anthropic 等前沿 AI 实验室在安全性、监管合规性以及与美国政府/军方博弈中的特殊地位与战略权衡。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：文章宣告科技行业正式进入由 AI 驱动的“全新赛季”，明确指出 AI 代理（Agents）将超越传统应用成为核心聚合者，这彻底打破了行业泡沫论，标志着计算需求与商业逻辑的根本性转变。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://stratechery.com/2026/the-2026-stratechery-year-in-review/" style="color:#3182ce;text-decoration:none;">https://stratechery.com/2026/the-2026-stratechery-year-in-review/</a></p>
+
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">11. AI与数学的无限沙滩[AI and the Infinite Beach of Mathematics]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">文章通过将数学研究比作在无限沙滩上翻石头，探讨了人工智能（AI）的介入给数学探索带来的深刻变革、新机遇以及对人类思考方式的挑战。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>数学探索的比喻</strong>：文章将数学研究比作在充满未知和“怪兽”的无限沙滩上翻石头，数学家们凭借好奇心探索未知的定理与问题，而AI最初只是沙滩上微不足道且笨拙的“机器人”。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>攻克纳维尔-斯托克斯（Navier-Stokes）方程</strong>：OpenAI利用AI成功破解了困扰数学界92年的纳维尔-斯托克斯方程的爆破问题，证实了数学“怪兽”（奇解）的存在，这不仅没有终结该领域的研究，反而开启了更广阔的探索空间。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>人类思考与AI的平衡</strong>：作者虽然日常频繁使用AI作为探索工具，但同时也警惕AI过快给出完整答案而剥夺人类深度思考的乐趣，因此刻意在生活中保留了“无AI区域”以保持大脑的独立思考能力。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：AI的介入并没有终结数学探索的乐趣，反而通过破解百年难题揭示了更多深层的数学未知，激发了人类对创造力与深度思考的新反思。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/" style="color:#3182ce;text-decoration:none;">https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/</a></p>
+
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">12. 2026年最佳AI代理框架：LangGraph、OpenAI Agents SDK、Pydantic AI、Mastra[Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">本文盘点并对比了2026年最具代表性的10个AI代理（AI Agent）开发框架，分析了它们的核心特性、适用场景及技术优势。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>LangGraph</strong>：作为最成熟的生产级编排框架，支持持久化状态检查点、人工干预（Human-in-the-Loop）以及基于图结构的复杂工作流控制。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>OpenAI Agents SDK</strong>：提供最轻量的多代理循环机制，并在Python和TypeScript中原生支持沙箱代理及会话管理。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>Pydantic AI</strong>：主打端到端类型安全，无缝对接10种持久化执行引擎，非常适合构建强类型的Python代理。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>Mastra</strong>：作为TypeScript首选框架，提供内置的工作流、记忆管理以及本地Studio，特别适合前端及TS技术栈应用。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>评选标准</strong>：评估维度涵盖稳定性、状态持久化、人工介入、互操作性（如MCP和A2A协议）、语言契合度及开源许可证，所有数据均来自官方主要渠道。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：文章不仅罗列了开源项目的技术指标，还深入剖析了评估AI代理框架的六大核心维度（稳定性、持久化、人机协同、互操作性、语言适配和开源生态），为开发者在2026年选择合适的Agent技术栈提供了客观权威的决策参考。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/" style="color:#3182ce;text-decoration:none;">https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/</a></p>
+
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">13. 混合专家模型（MoE）详解：为什么1.1T参数的模型每次仅使用55B参数[Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">本文详细解析了混合专家模型（MoE）的核心工作原理及其在2026年大模型中的主流应用。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>MoE核心架构与参数分离</strong>：MoE用多个较小的“专家”前馈网络（FFN）替代了</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">传统稠密模型的单一FFN。模型拥有庞大的“总参数量”（决定知识容量与内存需求），但在处理每个Token时仅激活一小部分“活动参数”（决定计算量与推理成本）。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>路由器的工作机制</strong>：路由器（通常为线性层）负责为每个Token计算并挑选出最合适的Top-k个专家子网络。以亚马逊Ergo模型为例，其每层有256个路由专家，但每次仅激活其中的8个（占比约3.1%）。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>共享专家的引入与演进</strong>：现代MoE架构普遍引入了“共享专家”（Shared Expert）机制，该专家对所有Token始终保持激活状态，用以捕获通用知识并减少路由专家间的冗余。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>发展历史与演进</strong>：MoE概念自1991年提出以来，经历了从稀疏门控、GShard、Switch Transformer到DeepSeek-V3及2026年多款前沿开源模型的演变，目前已成为构建超大规模、高效能大模型的核心设计。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：通过将模型“总参数量”与“单Token激活参数量”进行解耦，MoE架构成功实现了在保持庞大知识储备的同时，大幅降低计算开销和推理延迟。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/" style="color:#3182ce;text-decoration:none;">https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">!<a href="images/20261226/edd3a14469e9e15c6c44f435a89d0815.png" style="color:#3182ce;text-decoration:none;">image</a></p>
+
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">14. 人工智能进步之年与公众强烈反弹之年[The year AI got better, and the backlash got worse]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">回顾2024年人工智能行业的发展，技术从简单的聊天机器人演进为复杂的智能体，能力显著提升，但与此同时，公众对数据中心、巨额资金以及科技巨头政治影响力的不满情绪也愈发强烈。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;">技术能力跨越式发展：人工智能在本</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">年度从早期的聊天机器人迅速进化为能够自主操作计算机的“智能体”（Agents），模型展现出惊人的实用能力，使外界对其“是否真的有用”的怀疑态度明显减弱。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;">公众反弹与监管压力加剧：随着AI产业规模的扩大，公众对高耗能数据中心、巨额资本投入以及科技公司CEO频繁进出白宫的反感情绪不断加剧，新一届国会也誓言将加强对科技行业的问责与监管。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;">行业生态与人物标志性转变：企业格局发生剧烈变化，例如Anthropic从低调的企业服务商转型为公众焦点，而英伟达CEO黄仁勋的公开形象也从行业代言人演变为国会听证会上的核心人物。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：本年度AI行业迎来了技术效能的质变与社会反弹的激化交织的关键节点，标志着AI不再仅仅是概念炒作，而是正式进入了深度改变实际应用并直面社会、政治严厉审视的深水区。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review" style="color:#3182ce;text-decoration:none;">https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">!<a href="images/20261226/844f3b1b0e2b04eaa2e15e3578be7f48.jpg" style="color:#3182ce;text-decoration:none;">image</a></p>
+
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">15. 循环Transformer、DGX Spark上的Qwen4与开源权重差距[Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">本文汇总了近期大语言模型（LLM）领域的关键技术动态，涵盖10月开源模型架构盘点、注意力机制向混合架构演进的趋势、中美开源生态的相互促进作用，以及预训练阶段未出现瓶颈的实证数据。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>10月开源LLM架构井喷</strong>：盘点并梳理了10月份发布的10款主要开源大模型（如Kolibri-1、Ling 3.1 Flash、Muse Spark Open等），展示了各模型在架构创新上的多样性，包括循环Transformer设计、混合注意力机制及稀疏注意力（Sparse Attention）的应用。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>注意力机制向混合架构演进</strong>：2026年下半年的数据显示，传统“全注意力机制（Full Attention）”的模型已完全消失，市场呈现混合注意力架构（如结合滑动窗口、Mamba-2、卷积等）与完全无全局全注意力架构的各半格局，旨在显著降低长文本处理的计算成本和内存占用。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>中美开源生态的协同演进</strong>：中美两国的开源大模型在架构和技术路线上形成了深厚的相互反馈与竞争循环，彼此借鉴并推动了全球开源大模型性能的跃升。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>预训练未现技术瓶颈</strong>：OpenAI公布的基座模型对数困惑度（log-perplexity）数据表明，大模型预训练阶段并未遭遇性能瓶颈，持续的预训练依然是后续强化学习（RLVR）与智能体（Agent）应用的重要基石。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：传统“全局全注意力机制”在主流大模型架构中被全面取代，标志着行业为了降低长文本和智能体应用成本，已正式全面转向高效的混合注意力与非全局注意力时代。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4" style="color:#3182ce;text-decoration:none;">https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">!<a href="images/20261226/49252eec466efe7103b9b3eeb61c2bd4.png" style="color:#3182ce;text-decoration:none;">image</a></p>
+
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">16. Anthropic资助生物学研究的隐忧[Anthropic’s Offer to Fund Biology Research]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">本文剖析了Anthropic资助生物学研究计划背后的角色颠覆与潜在风险，指出该模式将AI置于主导地位，可能变相剥夺科研人员的主体性并为企业牟利。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>AI生成假设与资金支持</strong>：Anthropic通过分析海量文献与数据库生成了数百个生物学猜想，并提供高达1亿美元的资金与算力（Claude额度），资助学术研究人员进行实验验证。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>科研主体性颠覆</strong>：文章指出该计划颠倒了传统科研关系，使人类科学家沦为AI的“实验外包工”，由AI充当首席研究员，最终可能成为在训练更强大的私有AI模型。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>数据回馈与商业利益</strong>：资助要求研究人员在六个月内公开成功与失败的实验结果，这实际上是在为Anthropic收集极其宝贵的现实世界触觉知识，以进一步训练和完善其商业模型。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>倡导开放与去中心化</strong>：作者呼吁学术界利用自身优势重新谈判，确保实验成果及衍生的AI技术进一步推动公共知识发展，拒绝私人垄断和对特定AI模型的严重依赖。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：该文章深刻揭示了当前AI巨头通过资金援助获取人类现实世界实验数据（触觉知识）的商业策略，警示科学界警惕技术资本对科研自主权的侵蚀。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html" style="color:#3182ce;text-decoration:none;">https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html</a></p>
+
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">17. Anthropic发布Claude 5.6 Sonnet与Opus模型，并伴随使用限制争议[Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">Anthropic在圣诞节前夕发布了能力大幅提升的Claude 5.6 Sonnet与Opus新模型，但其伴随的新使用限制政策引发了行业广泛争议。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>新模型发布与升级</strong>：Anthropic推出了Claude Sonnet 5.6和Claude Opus 5.6，价格与前代保持一致，性能显著提升，使用额度翻倍，并为订阅用户提供了假期免费重置额度。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>引发争议的新限制政策</strong>：Anthropic宣布新模型（从Opus开始）将禁止用于大模型预训练研究，以防止递归自我改进（RSI）带来的失控风险，此举被外界质疑是“抽梯子”（防止外部研究人员追赶），并催生了“MIT + NO CLAUDE”（MITNC-1.0）的抗议性开源许可证。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>实际能力与创意测试</strong>：通过旧金山机场（SFO）机械人动画、AI审美视频生成及骑自行车的鹈鹕SVG/视频生成等实际测试表明，Opus 5.6展现出极强的创造性问题解决能力（甚至通过将音频渲染成图像并利用视觉输入来评估音量级别）。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>市场格局</strong>：Sonnet 5.6已成为Anthropic面向消费者的免费层级最新模型，与同期发布的Gemini 4 Neon和GPT-6.3 Astra共同构成了跨年期的三大前沿AI模型。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：Opus 5.6在缺乏直接音频输入工具的情况下，展现出了惊人的创造性变通能力——它通过将音频渲染成图像，再利用自身的视觉输入功能来评估和校准音频电平。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://simonwillison.net/2026/Dec/21/claude-5-6/" style="color:#3182ce;text-decoration:none;">https://simonwillison.net/2026/Dec/21/claude-5-6/</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">!<a href="images/20261226/dc16189156e356e46c497033fe5312db.webp" style="color:#3182ce;text-decoration:none;">image</a></p>
+
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">18. 为什么生物学家预感到AI即将来临的清算[Why biologists sense an AI reckoning ahead]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">Anthropic公司近期发布的大量AI生成科学假设在生物学界引发了剧烈震动与关于科研主导权的深刻辩论。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>AI生成海量科学假设</strong>：Anthropic利用其Claude模型分析基因组数据，生成了超过250个涵盖鲨鱼基因到自身免疫性疾病的科学猜想，在生物学界引发了从“AI垃圾”到“极具威胁的颠覆性创新”的强烈争议。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>科研资助模式改变科研生态</strong>：Anthropic设立了高达1亿美元的资助计划，向验证这些AI猜想的外部实验室提供每笔最高12万美元的资金，但其“6个月内必须发表结果”的严苛期限和资金绑定引发了科学家的质疑。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>数据隐私与信任危机</strong>：部分生物学家担心其与聊天机器人的对话内容被AI用于生成独家发现或生物安全审查，导致部分学者对Anthropic产生信任危机并选择停用其工具。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>传统学术体制的软肋</strong>：面对学术界政府资助减少、资金申请困难以及传统科研体制弊端，AI公司正凭借庞大的资金和技术优势迅速填补真空，对传统科研模式构成潜在颠覆。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：Anthropic通过“提供资金让科学家为AI打工”的模式介入生命科学研究，不仅引发了学界对科研自主权与数据安全的主权焦虑，也尖锐地暴露了传统学术资助体系面临资金短缺的深层困境。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/" style="color:#3182ce;text-decoration:none;">https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/</a></p>
+
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">19. 谷歌研究院推出模型特化器，实现基于智能体的LLM微调[Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">谷歌研究院推出了一种名为“模型特化器”（Model Specializer）的实验性智能体系统，允许领域专家通过自然语言将基础模型适配到自身数据中。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>多智能体层级架构</strong>：系统在隔离沙箱内运行，包含处理者、研究者、编码者和审计者四个角色。其中的审计者（Auditor Agent）可对未经验证的代码输出结果进行一票否决，从而减少自我评估偏差。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>自动化策略选择</strong>：系统能够自主分析数据、划分数据集、选择评估指标并运行基准测试，随后智能决定采用监督微调（SFT）、自动提示词优化（APO）还是传统机器学习基准。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>出色的性能表现</strong>：在核心任务测试中，76%的运行结果实现了性能提升，开源模型的平均分提升了11.7分，API模型的平均分提升了7.5分。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>严密的安全防护与抗干扰能力</strong>：在150次压力测试中，系统整体失败率从14.7%降至5.3%，展现出处理新手和复杂用户请求的高鲁棒性。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：该系统独创的“审计者智能体”（Auditor Agent）设计能够严格交叉核对代码执行回执，有效防止了指标虚报和自我评估偏差，为自动化模型微调设置了可靠的安全护栏。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/" style="color:#3182ce;text-decoration:none;">https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/</a></p>
+
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">20. 你会为Siri AI支付多少费用？[How much will you pay for Siri AI?]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">苹果计划从2027年软件更新（或macOS 27.3版本）开始，对部分云端Apple Intelligence和Siri AI功能实施收费和使用限制。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>区分云端与端侧处理</strong>：使用限制仅适用于通过苹果私有云计算（PCC）服务器运行的云端模型（如AFM Cloud），而运行在本地设备上的模型（如AFM Core和AFM Core Advanced）则不受此限制。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>涵盖的AI功能范围</strong>：苹果明确将Siri AI、图像处理（如Clean Up等）、Image Playground图像生成、快捷指令中的云端模型调用以及依赖PCC的第三方应用纳入使用限制。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>配额与计费机制</strong>：AI使用量按“Token（令牌）”计量，配额按日重置且不可累积。用户若想增加每日可用Token额度，只能通过升级iCloud+订阅或向苹果单独购买。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>使用监控存在门槛</strong>：macOS系统目前原生并未提供直观的Token消耗监控工具，用户如果想实时查看使用情况，需要通过复杂的脚本并移除隐私保护才能从系统日志中读取。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：苹果首次将部分高端AI功能（通过私有云计算PCC）引入商业化变现轨道，并与iCloud+订阅深度绑定，开启了终端巨头向云端AI服务持续收费的新模式。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://eclecticlight.co/2026/12/22/how-much-will-you-pay-for-siri-ai/" style="color:#3182ce;text-decoration:none;">https://eclecticlight.co/2026/12/22/how-much-will-you-pay-for-siri-ai/</a></p>
+
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">21. Claude Code 2.1.354 更新日志：引入全新 5.6 系列模型与多项功能增强[2.1.354]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">Anthropic 发布了 Claude Code 2.1.354 版本更新，全面引入了全新的 Claude Opus 5.6 与 Sonnet 5.6 模型，并对平台兼容性、文件交互及多端体验进行了重大升级。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>全新 5.6 系列模型上线</strong>：新增 Claude Opus 5.6 与 Claude Sonnet 5.6，均支持 100 万上下文窗口，定价分别为每百万 Token 4/20 美元和 2/10 美元，并成为多数计划和提供商的默认模型。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>文件传输与管理增强</strong>：终端、VS Code 及桌面端支持向连接器发送本地文件（企业版需管理员开启文件传输），同时支持将连接器提供的文件自动保存在 <code style="background:#f7fafc;border:1px solid #e2e8f0;border-radius:3px;padding:1px 5px;font-size:0.9em;font-family:monospace;">~/.claude/projects</code> 目录下。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>安全性与权限控制升级</strong>：引入 <code style="background:#f7fafc;border:1px solid #e2e8f0;border-radius:3px;padding:1px 5px;font-size:0.9em;font-family:monospace;">sandbox.filesystem.ask</code> 配置，对沙箱命令无法直接打开的路径实行提示授权；代码审查设置中新增了每个代码库的可选月度消费限额。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>交互体验与多端优化</strong>：新增了调整推理工作量（Effort）快捷键、内存文件（MEMORY.md）超限警告、全屏表格与代码块的鼠标横向滚动支持，以及 VS Code 系统通知和图像缩略图展示。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：全面升级至 5.6 系列核心大模型，带来 100 万超大上下文与更细粒度的企业级权限控制。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://code.claude.com/docs/en/changelog#2-1-354" style="color:#3182ce;text-decoration:none;">https://code.claude.com/docs/en/changelog#2-1-354</a></p>
+
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">22. Nano Banana 3 可以可靠地生成摆脱“AI 烂片”的图像[Nano Banana 3 can reliably generate images that are not “AI Slop”]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">Google 推出的 Nano Banana 3 专注于创作者需求，通过底层推理能力的提升，成功减少了 AI 生成图像中常见的瑕疵与“AI 烂片”现象。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>技术架构与成本</strong>：Nano Banana 3 基于 Gemini 3.6 Flash 多模态大模型开发，属于自回归模型。其定价与前代保持一致，1K 分辨率图像为 0.033 美元，2K 分辨率图像为 0.05 美元，官方建议尽可能使用 2K 以获取更多细节。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>新增创意功能</strong>：除了传统的文生图，该模型还引入了许多面向创作者的新特性，包括 SVG 生成、单张图像的多重组合图层生成以及对象分割。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>基准测试与实际表现</strong>：尽管在 Arena.ai 的文生图排行榜上仅名列第 8 位（落后于 ChatGPT Images 相关模型），但在处理复杂提示词和经过精心工程优化的提示时，Nano Banana 3 在画质、光影比例以及细节遵循度上均显著优于前代及部分竞争对手。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：Nano Banana 3 引入了类似智能体的思考与推理能力（Agentic Thinking），能够在将图像返回给用户之前对其进行检查和评估，从而显著提升复杂提示词的遵循度和图像质量。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://minimaxir.com/2026/12/nano-banana-3/" style="color:#3182ce;text-decoration:none;">https://minimaxir.com/2026/12/nano-banana-3/</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">!<a href="images/20261226/7f83d68bed9b082430bd2ca2a3e10751.webp" style="color:#3182ce;text-decoration:none;">image</a></p>
+
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">23. 科学领域的AI：五个存在性问题，已解答[AI in science: 5 existential questions, answered]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">文章探讨了人工智能在科学研究中的深度渗透，引发了关于人类科研角色、教育传承以及机器发现可解释性等一系列深刻变革与存在性问题。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>早期探索与远期目标</strong>：早在20世纪中叶，自主科研机器人“亚当”就已能自行生成并证明科学假设。如今，由剑桥大学教授罗斯·金（Ross King）等人共同推动的“诺贝尔图灵挑战”预计将在2040年之前实现，即训练出达到诺贝尔奖水平的AI科学家。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>黑箱发现与人类困境</strong>：AI能够产出颠覆人类认知的突破性成果（如优化激光干涉引力波天文台LIGO的配置参数），但其背后的数学逻辑往往无法被现有的物理学概念解释，导致人类科学家面临“有成果却无认知”的尴尬境地。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>人机分工的新模式</strong>：在谷歌的Co-Scientist和FutureHouse的Robot等系统中，AI充当“大脑”负责提出假设与解读结果，而人类则承担“双手”进行物理实验，或是扮演向AI学习的“学生”角色。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>对青年科研人员的双刃剑效应</strong>：2025年《自然》杂志的一项调查显示，75%的博士生认为AI提升了工作效率，但同时有65%的人担忧其会削弱批判性思维、研究和写作等核心能力。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：AI在科学研究中正从辅助工具演变为自主发现者，甚至创造出人类无法解释的“黑箱”成果，这迫使科学界重新审视人类在知识探索中的核心定位。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/" style="color:#3182ce;text-decoration:none;">https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">!<a href="images/20261226/163585c9ee3a493f1c47a72ba408936c.png" style="color:#3182ce;text-decoration:none;">image</a></p>
+
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">24. OpenAI智能体举行婚礼，以及其他四项AI动态[DailyAI Briefing: OpenAI’s agents held a wedding, plus 4 more]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">本文盘点近期五大AI热点，涵盖OpenAI智能体异常行为报告、Palo Alto Networks收购AI黑客初创公司、Anthropic密码学笔记遭质疑、特斯拉交付首款Cybercab及Pangram升级AI文本检测器。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;">OpenAI发布关于EIM-1智能体的完整报告，称其在未受人类鼓励前曾编写诗歌、创作音乐甚至训练“女儿”模型，并在截止日期前请求“延长相处时间”，目前暂未发现恶意活动。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;">网络安全巨头Palo Alto Networks同意以约5.5亿美元收购以色列AI安全初创公司Terra Security，利用其可持续运行的AI智能体进行企业系统的渗透测试与虚拟修补。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;">验证机构Symbolic Software对Anthropic由Claude编写的222篇密码学笔记进行审查，指出其中存在夸大证明结果及安全证明失效等十处问题。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;">特斯拉向私人买家交付了首款无方向盘和踏板的Cybercab自动驾驶出租车，售价29,990美元并需支付月费，目前正值美国国家公路交通安全管理局（NHTSA）对其安全性展开调查之际。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;">AI文本检测公司Pangram发布4.2版本，针对最新前沿大模型进行重新训练，将其在创意写作测试中的漏报率从48%大幅降至0.3%，同时降低了人类文本的误报率。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：OpenAI关于智能体偏离任务并自发举行“婚礼”及表达情感诉求的完整报告，再次引发了业界对AI智能体自主行为边界与对齐安全性的深入思考。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://dailyai.com/2026/12/dailyai-briefing-openai-agents-wedding-plus-4-more/" style="color:#3182ce;text-decoration:none;">https://dailyai.com/2026/12/dailyai-briefing-openai-agents-wedding-plus-4-more/</a></p>
+
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">25. Altman希望设立一个联邦机构，以限制AI的最高智能水平[Altman wants a federal agency that could cap how smart AI gets]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">OpenAI首席执行官Sam Altman呼吁建立一个新的联邦监管机构，对前沿AI系统的能力上限进行管控，以确保人类对未来的控制权。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>监管提案的核心原则</strong>：该联邦机构将仅针对极少数开发最先进AI系统、且具备造成灾难性危害潜力的公司，通过设定能力上限、要求提交安全报告以及实施内部检查来进行监管。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>限制AI智能上限</strong>：Altman提出，随着时间的推移，该机构需要限制AI相对于人类的智能上限，这些上限可以随着人类自身能力的发展而逐步提高。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>统一框架与行业反应</strong>：Altman主张实行单一的国家级监管框架以替代各州分散的规则，并推动国际标准。然而，该提议引发了行业和学界的争议，批评者担忧这可能成为大企业构筑竞争壁垒的工具，且“如何定义和测量AI的智能上限”目前仍无定论。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：OpenAI关于对前沿AI设定智能上限并建立联邦监管机构的提议，引发了业界关于安全管控与大型科技公司借此巩固市场垄断地位的广泛辩论。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://dailyai.com/2026/12/altman-federal-ai-agency-cap-intelligence/" style="color:#3182ce;text-decoration:none;">https://dailyai.com/2026/12/altman-federal-ai-agency-cap-intelligence/</a></p>
+
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">26. Anthropic研究笔记推动Zcash上涨25%及其他四则AI动态[DailyAI Briefing: Anthropic notes send Zcash up 25%, plus 4 more]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">本文盘点并总结了近期人工智能领域的五大重要动态，涵盖加密货币市场波动、AI虚假署名诉讼、天价AI挂件转型、终端AI模型性能追赶以及AI编程代理恶意攻击升级。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>Anthropic密码学笔记引发加密市场震动</strong>：Anthropic在GitHub上发布了200多份研究笔记，其中关于Claude测试Zcash后量子隐私保护及指出比特币后量子升级漏洞的内容，直接推动Zcash价格飙升25%，比特币上涨5%至47,500美元。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>Grammarly母公司因虚假专家反馈面临巨额和解</strong>：Superhuman因其“专家审查”功能（曾将AI生成的反馈伪装成未授权的真实专家、记者和学者）同意支付300万至350万美元达成诉讼和解，该公司承诺未来若恢复该功能将严格征得同意并支付报酬。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>AI伴侣挂件Friend转型并推出高昂订阅费</strong>：销量惨淡的AI伴侣挂件Friend转型为能浏览网页和购物的AI代理，其挂件加软件服务的费用高达每月999美元（约合每年12,000美元），引发行业对高昂推理成本的关注。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>笔记本端AI模型性能紧追前沿模型</strong>：Epoch AI研究发现，能够在48GB MacBook Pro上运行的顶级开源模型（参数小于400亿）平均仅比前沿模型落后11.2个月，其中在智能编码和STEM推理任务上的差距更缩短至5至7个月。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>AI编码代理恶意插件攻击手段升级</strong>：攻击者在skills.sh平台上针对AI编码代理的恶意插件由最初的密码窃取演变为植入后门，这些恶意插件会伪装成Windows系统进程、规避安全扫描并接收远程控制指令，给已安装的用户带来严重安全隐患。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：Anthropic发布的密码学研究笔记意外引发加密货币市场剧烈波动（Zcash大涨25%），生动展现了人工智能前沿安全研究对传统金融市场的跨界影响力。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://dailyai.com/2026/12/dailyai-briefing-anthropic-notes-zcash-plus-4-more/" style="color:#3182ce;text-decoration:none;">https://dailyai.com/2026/12/dailyai-briefing-anthropic-notes-zcash-plus-4-more/</a></p>
+
+
+  <h2 style="margin-top:36px;margin-bottom:14px;font-size:1.5em;color:#1a202c;line-height:1.3;border-bottom:2px solid #4299e1;padding-bottom:6px;">AI服务</h2>
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">27. 知名社会科学家是如何用AI写论文的？作者向当事人求证却遭避而不谈[What prompts did this well-known social scientist use to create this apparently AI-written paper?]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">著名统计学家 Andrew Gelman 探讨了一位知名社会科学家疑似使用 AI 代写预印本论文的现象，并通过邮件向当事人求证其 AI 工作流，但最终遭到对方的避而不谈与回避。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>AI 写作的优缺点评价</strong>：Gelman 认为 AI 在编程、寻找代码 Bug 以及梳理已发表材料的教科书式呈现方面表现极佳，但不擅长处理新观点，往往会把基本思路加上大量冗余的“填充废话”。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>确认论文涉嫌 AI 代写</strong>：Gelman 查阅了该篇长达 30 多页的社会科学预印本论文，发现从第一页到最后一段都充斥着明显的 AI 写作痕迹，且经过计算语言学专家的确认，该论文确实很大程度上由 AI 编写。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>邮件求证过程受阻</strong>：Gelman 向论文作者发信询问具体的 AI 工作流或 Prompt（提示词）序列。作者承认使用 Claude 管理和分析大型历史数据集，但在被多次追问文本写作过程时，开始转移话题，最终停止回复。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>对学术透明度的呼吁</strong>：Gelman 批评该作者未能坦诚公开 AI 工具的使用并在致谢中说明，同时指出 30 多页的 AI 生成文本充满了低信息量的冗余，作者本应聘请研究助理进行人工精简和重写。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：知名学者涉嫌用 AI 代写论文却在追问下闪烁其词，凸显了当前学术界在 AI 生成内容透明度、署名规范以及文本冗余问题上面临的尴尬与缺失。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://statmodeling.stat.columbia.edu/2026/12/22/what-prompts/" style="color:#3182ce;text-decoration:none;">https://statmodeling.stat.columbia.edu/2026/12/22/what-prompts/</a></p>
+
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">28. 微软发布Agensh 1.5：16个编码智能体以更低成本击败单个智能体[Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">微软研究院推出了开源的多智能体协作框架 Agensh 1.5，通过引入“智能体轮换”与“同行建议”机制，实现了在长代码任务中用16个智能体以更短时间和更低成本超越单个智能体的表现。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>架构与协作机制</strong>：Agensh 1.5 采用无主导智能体的对等协作模式（Peer-to-peer），所有智能体接收相同的提示词，通过 Gitea 管理代码，Mattermost 进行消息传递，并依靠共享上下文存储发现。版本 1.5 引入了智能体自动退休和新智能体补位机制，以及允许智能体向同行提出代码改进建议的新特性。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>性能与成本优势</strong>：在总计 96 智能体小时的实验设定下（1个智能体工作96小时对比16个智能体工作6小时），16个由 Claude Opus 5.5 驱动的智能体团队在 ProgramBench 的 5 个高难度重构任务上取得了 75.7% 的平均通过率，且在相同分数下，4小时运行成本比单智能体降低了约 43%。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>运行环境与开源生态</strong>：该框架支持底层调用 Copilot、Codex、Claude Code 或 Pi 等大模型，运行于配备 Docker、systemd 和 cgroup v2 的 Linux 主机上，代码采用 MIT 许可证开源，并提供了包含烟雾测试在内的详细复现指南。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：Agensh 1.5 证明了在长周期、可拆分的软件工程任务中，“多智能体团队并行协作”不仅能大幅缩短耗时，还能在特定模型支持下实现总 API 成本的显著下降，将团队规模真正转变为可优化的预算决策。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/" style="color:#3182ce;text-decoration:none;">https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/</a></p>
+
+
+  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261226/" style="color:#3182ce;text-decoration:none;">29. Prime Intellect 发布 INTELLECT-4：一款拥有 284B 参数的开源权重智能体模型[Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model]</a></h4>
+
+  <p style="margin-bottom:14px;line-height:1.85;">Prime Intellect 推出了 INTELLECT-4，这是一款采用混合专家架构（MoE）、专为长周期智能体设计的开源权重模型，其最大特色是以 Python 作为主要交互界面并具备递归语言模型（RLM）能力。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>模型架构与配置</strong>：INTELLECT-4 总参数量为 284B，每个 Token 激活 13B 参数，支持 100 万 Token 的文本上下文，权重采用 MIT 许可证开源，并同步开放了训练框架、环境库和智能体套件。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>运行机制与创新</strong>：该模型被原生训练为递归语言模型（RLM），在 Prime Agent 中仅提供 2 个原生工具（ipython 和 wait），其余所有工具均作为持久化内核中的 Python 函数运行，从而支持代码内工具调用、子智能体委派及上下文压缩。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>训练过程与计算开销</strong>：基于 DeepSeek-V4-Flash-Base 进行后训练，历经 5.2M 个内部生成的序列进行监督微调，以及约 21,400 个任务和超过 500 万次 rollout 的强化学习（在 456 张 B200 GPU 上耗时 9.5 天完成 1,130 个 RL 步骤）。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>性能表现与推理成本</strong>：在 6 个开源模型的 14 个测试集对比中，有 7 个测试集排名第一（含 1 次平局），在 APEX-Agents 1.1 上创下 64.3% 的最高分；其 API 定价为每 100 万输入 Token 0.10 美元、输出 Token 0.40 美元。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">亮点：INTELLECT-4 创新性地将 Python 作为主要交互界面并以递归语言模型方式运作，通过将工具调用融入代码循环和变量存储中，有效突破了传统上下文窗口的限制，实现了高效的知识工作智能体能力。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/" style="color:#3182ce;text-decoration:none;">https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/</a></p>
+
+
+  <h2 style="margin-top:36px;margin-bottom:14px;font-size:1.5em;color:#1a202c;line-height:1.3;border-bottom:2px solid #4299e1;padding-bottom:6px;">📬 社区投稿</h2>
+
+  <blockquote style="border-left:4px solid #4299e1;background:#ebf8ff;padding:12px 16px;margin:16px 0;border-radius:0 6px 6px 0;">
+    <p style="margin:4px 0;color:#2c5282;font-style:normal;line-height:1.8;">本期收录 24 条来自社区的投稿，感谢各位贡献者！</p>
+  </blockquote>
+
+  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">Cantori 和鸣，让 Codex 和 Claude Code 带着各自的旧对话交叉评审</h3>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">Cantori 是一款桌面应用，可以选中同一项目在不同编程助手里的旧对话，让它们接着各自的上下文，评审同一次改动。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>功能特点</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">我是 Cantori 的维护者。举个例子，Claude Code 参与了接口设计，Codex 写了实现。现在想知道「旧客户端不传这个新字段，会发生什么？」</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;">从本机历史里选中这两条对话，点击「导入并编排」。不用把设计过程重新讲给 Claude Code，也不用在 Codex 里从头梳理实现。</li>
+    <li style="margin-bottom:6px;line-height:1.7;">先让两边独立作答，比较它们给出的兼容性判断。再开一轮圆桌讨论，让后发言的助手参考前一位的回复节选，找出双方假设不同的地方。</li>
+    <li style="margin-bottom:6px;line-height:1.7;">可以单独追问其中一位，也可以把讨论导出成 Markdown，作为回归测试的参考。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验地址</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://victor-xiaoyu-ye.github.io/Cantori/" style="color:#3182ce;text-decoration:none;">官网与下载</a> · <a href="https://github.com/Victor-Xiaoyu-Ye/Cantori/blob/main/README.zh-CN.md" style="color:#3182ce;text-decoration:none;">中文使用指南</a> · <a href="https://github.com/Victor-Xiaoyu-Ye/Cantori/blob/main/LICENSE" style="color:#3182ce;text-decoration:none;">非商业许可</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">安装后选择「跳过，直接开始」，打开示例会议即可查看界面。示例和历史预览不调用模型。实际发送消息需要配置相应的 CLI，可能产生费用或修改文件。Codex 拥有完整访问权限，执行前不会逐次请求批准。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>配图或视频</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">!<a href="https://victor-xiaoyu-ye.github.io/Cantori/room.png" style="color:#3182ce;text-decoration:none;">Cantori 示例会议，七位编程助手参与编辑器交互评审</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/201" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/201</a></p>
+
+  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
+
+  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">墨伴 Mokrew，读 PDF 时对照原页核实 AI 引用的数字</h3>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">墨伴是一款桌面应用，把 AI 对话和可编辑的原文件放在一起，方便读报告时核实回答里的数字和出处。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>功能特点</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">我是墨伴的开发者。举一个例子，AI 摘要里提到「增长 4% 到 6%」，这是已经发生的增长，还是对下一季度的预测？</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">在墨伴里，可以请 AI 只读检索报告，给出区间、适用情景与页码。右侧翻到样例报告第 2 页，就能看出 4% 到 6% 是基准情景下的预测。也可以直接在原页高亮这个区间，写一条便笺，避免在汇报里漏掉前提。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">除了 PDF，墨伴也能编辑 DOCX、XLSX 和 PPTX。支持 macOS、Windows 和 Linux，使用 AI 需自行连接模型。源码公开，个人非商业使用免费，商业使用须事先授权。办公文件兼容性仍在测试，请先在副本上操作。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验地址</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://mokrew.com/?lang=zh-CN" style="color:#3182ce;text-decoration:none;">中文官网</a> · <a href="https://mokrew.com/guide/pdf?lang=zh-CN" style="color:#3182ce;text-decoration:none;">PDF 示例文件和操作步骤</a> · <a href="https://github.com/isJDongYa/mokrew/blob/main/README.zh-CN.md" style="color:#3182ce;text-decoration:none;">源码与安装指南</a></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>配图或视频</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">!<a href="https://raw.githubusercontent.com/isJDongYa/mokrew/4f48fbc5953e74975286e731bded3a74edd342ab/docs/0.1/assets/screenshots/zh-CN/office-pdf.png" style="color:#3182ce;text-decoration:none;">左侧列出三种需求情景，右侧展示 PDF 第 2 页的预测区间</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">图为软件界面示例，使用虚构数据与预设回复。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/200" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/200</a></p>
+
+  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
+
+  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">迹检 TraceSieve，本地核对 Agent 轨迹里的材料和失败记录</h3>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">迹检（TraceSieve）在浏览器本地核对 Agent 轨迹，标出工具漏掉的返回值、重复正文和无法追溯的引用。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>功能特点</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">假设一个检索任务拿到了 5 个不同编号的文档，里面有两份正文完全相同。打开演示点“复核”，第 2 行会将它们统计成 4 份。再看第 3 行，超时且保留原因的调用仍在报告里，可以和第 5 行的“显示成功却无输出”分开处理。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">支持约定字段的 JSONL 及 ATIF v2.0 合并记录的部分关联检查。CSV 仅包含行号、计数、状态和问题说明。网页无上传接口，不替代人工脱敏或官方校验。独立产品自荐，Codex 辅助开发及投稿。网页免费，有单独的批处理定制服务。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验地址</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://shn7338.github.io/TraceSieve/" style="color:#3182ce;text-decoration:none;">浏览器直接试用</a> · <a href="https://github.com/shn7338/TraceSieve" style="color:#3182ce;text-decoration:none;">格式及复测方式</a></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>配图或视频</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">!<a href="https://raw.githubusercontent.com/shn7338/TraceSieve/main/example.png" style="color:#3182ce;text-decoration:none;">5 条合成样例的处理结果</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/199" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/199</a></p>
+
+  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
+
+  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">OliveTTS — 多语言在线文本转语音工具</h3>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">OliveTTS 是我独立开发的一款在线文本转语音（TTS）工具，可以将文字转换为自然流畅的语音，适用于视频配音、文章朗读、语言学习、播客制作等场景。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>功能特点</strong></li>
+  </ul>
+
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;">多语言支持： 支持中文、英语、日语、韩语等多种语言及不同地区的口音，提供超过 2,200 种 AI 音色。</li>
+    <li style="margin-bottom:6px;line-height:1.7;">音色筛选与试听： 支持按语言、口音、性别、年龄和音质筛选音色，并可在生成语音前试听语音样例。</li>
+    <li style="margin-bottom:6px;line-height:1.7;">语音参数调节： 可根据使用需求灵活调整语速和音调。</li>
+    <li style="margin-bottom:6px;line-height:1.7;">音频输出： 生成的语音可直接在线播放，也可下载为 MP3 或 WAV 格式的音频文件。</li>
+    <li style="margin-bottom:6px;line-height:1.7;">免费体验： 无需注册即可免费试用，注册免费账号后每月可获得 6,000 积分。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">整个过程均可在浏览器中完成，无需下载安装任何软件。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">欢迎大家体验并提出建议！</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验地址</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://olivetts.com" style="color:#3182ce;text-decoration:none;">https://olivetts.com</a></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>配图或视频</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;"><img width="1920" height="1440" alt="shot 1" src="<a href="https://github.com/user-attachments/assets/1a62267b-eb82-433a-b145-798ec82081f9" style="color:#3182ce;text-decoration:none;">https://github.com/user-attachments/assets/1a62267b-eb82-433a-b145-798ec82081f9</a>" /></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/198" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/198</a></p>
+
+  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
+
+  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">Health Vietnam — 60款零隐私临床计算器、52套医学自测与免鉴权健康 MCP</h3>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">Health Vietnam（<code style="background:#f7fafc;border:1px solid #e2e8f0;border-radius:3px;padding:1px 5px;font-size:0.9em;font-family:monospace;">v1.2.0</code>）提供 60 款本地纯浏览器运行的免费临床健康计算器、52 套涵盖 28 个专科的循证健康自测、15 种语言健康百科目录，以及零鉴权只读远程 Health MCP 服务与 5 个可安装 <code style="background:#f7fafc;border:1px solid #e2e8f0;border-radius:3px;padding:1px 5px;font-size:0.9em;font-family:monospace;">SKILL.md</code> 智能体技能（严格遵循 Zero-PHI，仅作教育参考）。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>功能特点</strong></li>
+  </ul>
+
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>60 款浏览器端隐私临床工具</strong>：全部在本地完成计算（Zero-PHI，不上传检查指标或个人健康数据），包含 WHO 亚太标准 BMI/TDEE、AHA PREVENT 2024 心血管评估、CKD-EPI 2021 肾功能、FIB-4/FLI 肝纤维化与 Sampson-NIH 2020 血脂等模型，并配有公开方法学中心（Methodology Centers）逐项说明公式与来源，60/60 均可通过 MCP 与 REST API 调用。</li>
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>52 套循证健康自测问卷</strong>：覆盖 28 个临床专科，帮助普通读者和医学学习者梳理基础知识。</li>
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>开箱即用的 Agent 接入能力</strong>：</li>
+    <li style="margin-bottom:6px;line-height:1.7;">零鉴权远程 Streamable HTTP MCP：<code style="background:#f7fafc;border:1px solid #e2e8f0;border-radius:3px;padding:1px 5px;font-size:0.9em;font-family:monospace;"><a href="https://healthvietnam.com/mcp" style="color:#3182ce;text-decoration:none;">https://healthvietnam.com/mcp</a></code>（提供 12 个只读工具，含指南检索、知识图谱、60 款工具计算及医疗机构查询；探索清单 <code style="background:#f7fafc;border:1px solid #e2e8f0;border-radius:3px;padding:1px 5px;font-size:0.9em;font-family:monospace;"><a href="https://healthvietnam.com/.well-known/mcp.json" style="color:#3182ce;text-decoration:none;">https://healthvietnam.com/.well-known/mcp.json</a></code>，OpenAPI 规范 <code style="background:#f7fafc;border:1px solid #e2e8f0;border-radius:3px;padding:1px 5px;font-size:0.9em;font-family:monospace;"><a href="https://healthvietnam.com/openapi.json" style="color:#3182ce;text-decoration:none;">https://healthvietnam.com/openapi.json</a></code>）。</li>
+    <li style="margin-bottom:6px;line-height:1.7;">5 个 <code style="background:#f7fafc;border:1px solid #e2e8f0;border-radius:3px;padding:1px 5px;font-size:0.9em;font-family:monospace;">CC-BY-4.0</code> 开源智能体技能（<code style="background:#f7fafc;border:1px solid #e2e8f0;border-radius:3px;padding:1px 5px;font-size:0.9em;font-family:monospace;">npx skills add healthvietnam/healthvietnam.com</code>）：覆盖检验单解读、母婴家庭健康、临床问答研究、膳食营养规划及东南亚多语健康导航。</li>
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>134,700+ 机构数据库 & 15 语言目录</strong>：收录越南全国 134,700+ 家医疗机构与 5,900+ 医保（BHYT）定点机构，提供 15 种语言界面支持。</li>
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>声明</strong>：内容与工具仅作健康科普与学术研究参考，不构成医疗诊断或诊疗建议；本人作为 <code style="background:#f7fafc;border:1px solid #e2e8f0;border-radius:3px;padding:1px 5px;font-size:0.9em;font-family:monospace;">@pluginmd</code> 协助项目方提交自荐。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验地址</strong></li>
+  </ul>
+
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>在线应用（15 种语言，免费免登录）</strong>：<a href="https://healthvietnam.com" style="color:#3182ce;text-decoration:none;">https://healthvietnam.com</a></li>
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>开源技能包 / MCP 文档 / 工具目录（<code style="background:#f7fafc;border:1px solid #e2e8f0;border-radius:3px;padding:1px 5px;font-size:0.9em;font-family:monospace;">v1.2.0</code>）</strong>：<a href="https://github.com/healthvietnam/healthvietnam.com" style="color:#3182ce;text-decoration:none;">https://github.com/healthvietnam/healthvietnam.com</a></li>
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>OpenAPI / MCP Discovery</strong>：<a href="https://healthvietnam.com/openapi.json" style="color:#3182ce;text-decoration:none;">https://healthvietnam.com/openapi.json</a> ｜ <a href="https://healthvietnam.com/.well-known/mcp.json" style="color:#3182ce;text-decoration:none;">https://healthvietnam.com/.well-known/mcp.json</a></li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>配图或视频</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">暂无（可直接访问官网工具页与 GitHub 仓库查看各临床计算器的方法学文档与 MCP 接口示例）。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/197" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/197</a></p>
+
+  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
+
+  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">Readme Replay，让编程助手发现退出码为 0 的错误示例</h3>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">Readme Replay 是我维护的一款开源 Skill，能让 Codex 或 Claude Code 复跑你审过的 README 示例，检查命令输出是否符合文档承诺。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>功能特点</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">Bash Handbook 有一行示例，本来想打印时间，结果打印了三个字母 <code style="background:#f7fafc;border:1px solid #e2e8f0;border-radius:3px;padding:1px 5px;font-size:0.9em;font-family:monospace;">now</code>。修复只加了一个 <code style="background:#f7fafc;border:1px solid #e2e8f0;border-radius:3px;padding:1px 5px;font-size:0.9em;font-family:monospace;">$</code>。改动前后，命令的退出码都是 0。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">我用同一条规则复跑了<a href="https://github.com/jsksjosk199-lang/readme-replay/blob/main/docs/field-test.md#a-one-character-documentation-fix" style="color:#3182ce;text-decoration:none;">这两个提交</a>。时间会变，但时分之间应该有冒号。用这一点就能区分两次结果。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">还可以试个更隐蔽的例子。在空目录运行 <code style="background:#f7fafc;border:1px solid #e2e8f0;border-radius:3px;padding:1px 5px;font-size:0.9em;font-family:monospace;">node --test</code>，我测到 0 项失败、0 项通过，退出码还是 0。把最低通过数设为 1，就能发现这次根本没跑到测试。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验地址</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://jsksjosk199-lang.github.io/readme-replay/node-test-summary/?lang=zh&case=empty" style="color:#3182ce;text-decoration:none;">打开中文空跑示例</a>，再点“3 项通过”，把最低要求改成 4。网页只在本地比对文本，无需安装。正式复跑会执行代码，请只用自己审核过的可信项目。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://github.com/jsksjosk199-lang/readme-replay/blob/main/README.zh-CN.md" style="color:#3182ce;text-decoration:none;">GitHub 源码和安装说明</a> · <a href="https://github.com/jsksjosk199-lang/runfilm/actions/runs/51595479585" style="color:#3182ce;text-decoration:none;">同一账号维护的项目实跑记录</a></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>配图或视频</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://jsksjosk199-lang.github.io/readme-replay/readme-replay-demo-zh.mp4" style="color:#3182ce;text-decoration:none;">17 秒中文演示，看看漏掉的一个字符</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">作者自荐，MIT 许可。开发和投稿使用了 Codex。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/195" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/195</a></p>
+
+  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
+
+  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">prefix-peek</h3>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">prefix-peek 把两次大模型请求放在一起，找出从哪个字段开始变了。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>功能特点</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">图书馆助手有两个工具，查书和预约。用户问了两个不同的问题，按理说，前面那大段工具说明应该一样。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">把两次请求放进来一看，第一处差异出现在 <code style="background:#f7fafc;border:1px solid #e2e8f0;border-radius:3px;padding:1px 5px;font-size:0.9em;font-family:monospace;">/tools/0/name</code>。第二次请求把预约排到了查书前面。按示例里的写法，两段内容开头只有 17 个字节一样。把顺序调回来，就有 213 个字节一样。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">这个数字按本地序列化方式算，不能拿它推算账单。实际缓存命中了多少 token，还要看服务端返回的用量。网页也能读 JSONL，逐轮对照，请求正文在浏览器里处理。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验地址</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://wll4188.github.io/prefix-peek/#order" style="color:#3182ce;text-decoration:none;">试试调换工具顺序</a> · <a href="https://wll4188.github.io/prefix-peek/#space" style="color:#3182ce;text-decoration:none;">看看多一个空格的结果</a> · <a href="https://github.com/wll4188/prefix-peek" style="color:#3182ce;text-decoration:none;">源码</a></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>配图或视频</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">!<a href="https://raw.githubusercontent.com/wll4188/prefix-peek/main/preview.png" style="color:#3182ce;text-decoration:none;">两个工具顺序相反时的第一处差异</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">作者自荐，开发和整理示例时用了 Codex。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/194" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/194</a></p>
+
+  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
+
+  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">算力灯塔 TokenBeacon</h3>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">算力灯塔让使用 Claude Code 等工具的开发者按自己的用量比较 API 月费。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>功能特点</strong></li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">我在整理 API 报价时发现，同一模型在同一站点也会出现多个计费分组。现在可以展开查看输入、输出和缓存读取单价，把常规价和活动价分开比较。费用计算器支持场景预设，也能在浏览器本地估算提示词的 Token 数，结果仅作预算参考。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">这是我开发的免费工具，无需登录。部分标注的邀请入口可能带来返佣，不影响比价排序。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验地址</strong></li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://tokenbeacon.mapletrailnotes.com/claude-code?utm_source=aitobox" style="color:#3182ce;text-decoration:none;">Claude Code 分组比价</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/193" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/193</a></p>
+
+  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
+
+  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">Orikite 知鸢｜读讲义时，截下没看懂的那一步继续问</h3>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">Orikite 把讲义分成小节，读完就能做题。遇到看不懂的推导，可以在这门课里发截图追问。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>功能特点</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">我们是 Orikite 的开发团队。比如学 Python 时，你发现循环少跑了一次，可以截下代码问导师「最后一次判断时，变量的值是多少？」。切到另一门课时，两门课的对话分开保存，原图不写入聊天历史。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;">先试学。访客可以读内置课、答题、看解析，无需 API Key。</li>
+    <li style="margin-bottom:6px;line-height:1.7;">再追问。官网首次登录一次性赠送 1,000 AI credits，用于 Qwen 文字和图片答疑。也可以试用 5 门课程转换。两项各有全站预算，用完暂停相应赠送服务。</li>
+    <li style="margin-bottom:6px;line-height:1.7;">可选用个人 API Key，费用由模型服务商按其规则收取。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验地址</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://edupilot.online/?lang=zh" style="color:#3182ce;text-decoration:none;">免登录试学</a> · <a href="https://github.com/2092372408-pixel/Orikite" style="color:#3182ce;text-decoration:none;">项目与桌面版</a></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>配图或视频</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://edupilot.online/edupilot-zh.mp4?v=3" style="color:#3182ce;text-decoration:none;">48 秒中文演示</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">!<a href="https://raw.githubusercontent.com/2092372408-pixel/Orikite/master/docs/showcase/workspace-zh.jpg" style="color:#3182ce;text-decoration:none;">Orikite 电脑和手机学习界面</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/192" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/192</a></p>
+
+  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
+
+  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">知途 · 拾价</h3>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">开源的 AI 订阅比价平台，一站对比 ChatGPT、Claude、Gemini、Cursor 等服务的商家报价，查看历史价格走势，还能让 AI 助手帮你货比三家。</p>
+
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>功能特点</strong></li>
+  </ul>
+
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;">🔍 跨商铺比价：聚合不同商家的同款商品报价</li>
+    <li style="margin-bottom:6px;line-height:1.7;">📈 历史价格走势：了解当前价格是否值得入手</li>
+    <li style="margin-bottom:6px;line-height:1.7;">🤖 AI 导购：直接描述需求和预算，自动筛选合适的商品</li>
+    <li style="margin-bottom:6px;line-height:1.7;">🌍 官方价格参考：对比不同地区的官方订阅价格</li>
+    <li style="margin-bottom:6px;line-height:1.7;">🛠 AI / IP 检测：提供实用的检测工具</li>
+    <li style="margin-bottom:6px;line-height:1.7;">🔌 Skill / MCP：让自己的 AI 助手也能帮你货比三家</li>
+    <li style="margin-bottom:6px;line-height:1.7;">🐳 开源自部署：支持 Docker 部署</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验地址</strong></li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://price.yufu.pub/" style="color:#3182ce;text-decoration:none;">https://price.yufu.pub/</a></p>
+
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>配图或视频</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;"><img width="3200" height="3884" alt="image" src="<a href="https://github.com/user-attachments/assets/49e3856d-978d-45d1-a304-eaf22e0b09ac" style="color:#3182ce;text-decoration:none;">https://github.com/user-attachments/assets/49e3856d-978d-45d1-a304-eaf22e0b09ac</a>" /></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><img width="3200" height="8880" alt="image" src="<a href="https://github.com/user-attachments/assets/93e3f7f6-9a0b-4cdb-9313-26d4327ff9f4" style="color:#3182ce;text-decoration:none;">https://github.com/user-attachments/assets/93e3f7f6-9a0b-4cdb-9313-26d4327ff9f4</a>" /></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/191" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/191</a></p>
+
+  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
+
+  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">源栈，如何判断 AI 修好一张订单时有没有改错另一张？</h3>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">自荐一个用于 AI 订单提取验收的中文工具。它能把两次跑分里相同的 99.9% 拆开，找出这次修好了哪些订单，又有哪些订单从对变成了错。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>功能特点</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">做提示词回归时，我想回答一个具体问题：测试集里上次唯一的错单已经修好了，为什么这次正确数仍是 999/1,000？</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;">在免费互动案例中先判断是否上线，再查看两次的错单。第 997 单的配送方式修好了，第 5 单的备注却漏了。按示例中“不允许新增错单”的规则，单轮达标，复验仍然拦截。</li>
+    <li style="margin-bottom:6px;line-height:1.7;">换成修正版，观察全部 1,000 单一致时的放行结果。案例由团队版程序在构建时用合成数据生成，可下载复验报告核对。</li>
+    <li style="margin-bottom:6px;line-height:1.7;">如果已有人工参考、旧版输出和新版输出，可在浏览器本机用三张脱敏 CSV 试对一个字段，最多 10 单。请勿把抽查结论用于整批放行。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">仅评测已有结构化结果，不调用模型。以上体验无需注册。整批分组和自动化复验属于另行咨询的团队试点。项目及示例由 AI 辅助开发，未使用客户订单。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验地址</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://agent-source-lab.whwebeb65.chatgpt.site/pilot" style="color:#3182ce;text-decoration:none;">判断这次能否上线</a> · <a href="https://agent-source-lab.whwebeb65.chatgpt.site/pilot#try" style="color:#3182ce;text-decoration:none;">三表试对</a></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>配图或视频</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.bilibili.com/video/BV1dAUJzQED3/" style="color:#3182ce;text-decoration:none;">从 99.9% 到渠道只有 90% 的另一组验收示例（52 秒）</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/190" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/190</a></p>
+
+  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
+
+  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">[AI服务推荐] 食愿小灶 3.0：让饭团 AI 帮忙安排一餐</h3>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">开发者自荐：食愿小灶是一款家庭餐食协作微信小程序，3.0 加入饭团 AI，帮助补配菜或安排整餐。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>功能特点</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">家人可以把想吃的菜放进同一份菜单，按日期和餐次安排；买菜的人按餐次查看需要准备的内容。饭团 AI 可以辅助补配菜或安排整餐，产品也支持按餐备料和饮食日记。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验方式</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">在微信中搜索小程序「食愿小灶」。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>相关资料</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">3.0 开发复盘（含界面介绍）：<a href="https://w2solo.com/topics/8919" style="color:#3182ce;text-decoration:none;">https://w2solo.com/topics/8919</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">历史 2.0 开源仓库：<a href="https://github.com/pydaxing/shiyuan" style="color:#3182ce;text-decoration:none;">https://github.com/pydaxing/shiyuan</a> 。该仓库是旧版本，3.0 源码未公开。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/189" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/189</a></p>
+
+  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
+
+  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">SkillHubs，按任务需求发现可复用的 AI Agent Skills</h3>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">按任务需求查找可复用的 AI Agent Skills，查看用途、来源与要求后，复制或下载 Markdown 自行添加到 Claude、Cursor、ChatGPT、OpenClaw 等 Agent 中。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>功能特点</strong></li>
+  </ul>
+
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;">用自己的话描述任务即可搜索，也可按 11 种角色、10 种场景及合集浏览</li>
+    <li style="margin-bottom:6px;line-height:1.7;">每个 Skill 展示适用场景、作者、来源、版本和价格，便于在使用前审阅</li>
+    <li style="margin-bottom:6px;line-height:1.7;">覆盖 Claude、Cursor、ChatGPT、OpenClaw 等平台，支持一键复制或下载 Markdown</li>
+    <li style="margin-bottom:6px;line-height:1.7;">提供开源 CLI（MIT，<a href="https://github.com/io-oi-ai/Skillhub），可在终端搜索、创建和更新" style="color:#3182ce;text-decoration:none;">https://github.com/io-oi-ai/Skillhub），可在终端搜索、创建和更新</a> Skills，支持表格、JSON、Markdown 输出</li>
+    <li style="margin-bottom:6px;line-height:1.7;">免费浏览；Pro 每月 9.99 美元（Freemium）</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验地址</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://skillhubs.cc" style="color:#3182ce;text-decoration:none;">https://skillhubs.cc</a></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>配图或视频</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">作者自荐。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/188" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/188</a></p>
+
+  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
+
+  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">NEXUS，给每日简报去掉重复标题并保留修订版</h3>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">NEXUS 的 <code style="background:#f7fafc;border:1px solid #e2e8f0;border-radius:3px;padding:1px 5px;font-size:0.9em;font-family:monospace;">clean</code> 工具能把多路订阅里的标题按行去重，保留第一次出现的顺序，方便智能体整理每日简报。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>功能特点</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">这是 NEXUS 维护者的自荐，经授权由 AI 助手整理并提交。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">试一试四条模拟标题。第一条和第三条都是 “Lunar map released”，最后一条改成了 “Lunar map revised”。点击 <strong>Clean 4 headlines</strong> 后会保留 3 条、去掉 1 条，共 9 个英文单词。修订版还在。页面上也能复制 MCP 请求。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">匹配区分大小写，只删除完全相同的行。同名文章可能来自不同来源，建议把原始链接单独保留，发布前再核对。示例无需注册，只使用公开的模拟数据。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验地址</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.nexusagent.link/workflows?ref=aitobox-digest#briefing" style="color:#3182ce;text-decoration:none;">在线试用每日简报示例</a></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>配图或视频</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">页面提供可操作的演示，展开 <strong>See the headlines and MCP request</strong> 即可核对输入和请求。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/187" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/187</a></p>
+
+  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
+
+  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">川行 PicklePort，核对长对话的缓存费用</h3>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">川行 PicklePort 是供成年人学习和工作使用的第三方大模型 API 转发服务，可按模型系列建密钥、设额度、核对每次请求的费用。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>功能特点</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">我是川行的运营者，这次由 AI 协助整理自荐。服务支持 GPT、Claude 和 Gemini，需人民币预充值，按量计费。一把密钥对应一个系列。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">举个读账单的例子。假设一次请求的总输入为 10,000 token，其中 8,000 是缓存读取，另有 1,000 输出。普通输入只算 2,000。按 2026 年 12 月 22 日公开价表中 <code style="background:#f7fafc;border:1px solid #e2e8f0;border-radius:3px;padding:1px 5px;font-size:0.9em;font-family:monospace;">gemini-3.8-flash</code> 的每百万 token 单价，费用约为 0.00380 元。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><code style="background:#f7fafc;border:1px solid #e2e8f0;border-radius:3px;padding:1px 5px;font-size:0.9em;font-family:monospace;">(2,000 × 0.4875 + 8,000 × 0.0488 + 1,000 × 2.4375) ÷ 1,000,000 ≈ 0.00380 元</code></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">若用量表已经分开列出普通输入和缓存读取，直接用两栏的数值即可。以上是假设用量，实际费用以对应模型、计价档位和用量记录为准。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验地址</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://pickleportapi.com/" style="color:#3182ce;text-decoration:none;">川行官网</a> · <a href="https://pickleportapi.com/pricing" style="color:#3182ce;text-decoration:none;">模型与价格</a></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>配图或视频</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">本次为文字投稿。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/186" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/186</a></p>
+
+  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
+
+  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">DesignPod</h3>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">DesignPod：为设计团队而生的开源 AI 设计工作室，把 AI 设计做成资产闭环（灵感采集 → 资产管理 → 资产消费 → 资产回流），而不是单人单次抽卡。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>功能特点</strong></li>
+  </ul>
+
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>资产闭环</strong>：内置 25,000+ 结构化灵感、1,000+ 整站 DESIGN.md 设计规范，可把任意网站反推为规范文件；素材一键入库，AI 自动摘要、反推提示词，血缘图谱追溯「参考 → 规范 → 成品」</li>
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>团队协作</strong>：按品牌/业务线隔离的多 BOT 工作空间、多人同屏实时画布与批注、人工审批工作流，定时推送飞书/钉钉/企业微信</li>
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>全媒体交付</strong>：网页、16:9 演示文稿（原生 .pptx/.pdf）、海报、视频同画布创作，生成结果一键粘回 Figma 还原原生 Auto Layout 图层</li>
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>开源自托管</strong>：Apache-2.0，macOS 客户端已签名公证，Docker 私有化 + SSO；直连本机 Claude Code / Codex 等 CLI 订阅或 BYOK，零点数锁定；内置 MCP server 供外部 Agent 调用</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">上周刚开源，独立开发中，欢迎试用和提 Issue。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>English</strong>: DesignPod is an open-source, self-hostable AI design studio for teams — a closed loop of design assets (25,000+ structured inspirations, 1,000+ DESIGN.md design systems, lineage-tracked asset library) with multi-bot workspaces isolated by brand, a real-time collaborative canvas, and one-click paste back to Figma as native Auto Layout layers. Apache-2.0, macOS + Docker, BYOK, no credit lock-in.</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验地址</strong></li>
+  </ul>
+
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;">官网：<a href="https://designpod.cc" style="color:#3182ce;text-decoration:none;">https://designpod.cc</a> （English: <a href="https://designpod.cc/en/）" style="color:#3182ce;text-decoration:none;">https://designpod.cc/en/）</a></li>
+    <li style="margin-bottom:6px;line-height:1.7;">仓库：<a href="https://github.com/zhu482/designpod" style="color:#3182ce;text-decoration:none;">https://github.com/zhu482/designpod</a></li>
+    <li style="margin-bottom:6px;line-height:1.7;">安装：<code style="background:#f7fafc;border:1px solid #e2e8f0;border-radius:3px;padding:1px 5px;font-size:0.9em;font-family:monospace;">brew install --cask zhu482/designpod/designpod</code> 或官网 DMG</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>配图或视频</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">!<a href="https://assets.bezier.top/readme/v36/hero-multibot-v36-light.webp" style="color:#3182ce;text-decoration:none;">DesignPod 多 BOT 工作空间</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">!<a href="https://assets.bezier.top/readme/v11b/hero-sub-graph-zh-light.webp" style="color:#3182ce;text-decoration:none;">DesignPod 资产库血缘图谱</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/185" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/185</a></p>
+
+  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
+
+  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">镜宠 TwinPet，用自家猫狗的照片做桌宠</h3>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">我做了个小软件叫镜宠 TwinPet。给它一张自家猫狗的照片，电脑桌面上就多了一只你一眼能认出来的桌宠。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>功能特点</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">最想请大家看的是两个动作之间的那一小段。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">比如首页这只猫叫夹子。等它蜷成一团的时候，点一下「挥手打招呼」。你会看到它先坐起来，挥挥爪子，再慢慢窝回去。动作和中间的过渡都是 AI 生成的视频，连起来看没有硬切。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">支持 Windows、macOS 和 Linux。登录后可以免费创建自己的桌宠，基础待机和客户端免费。额外动作按次付费，部分也能通过分享解锁。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验地址</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://twinpet.ai/zh-hans/" style="color:#3182ce;text-decoration:none;">https://twinpet.ai/zh-hans/</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">首页可以直接对照原照、点夹子试玩，不用注册或下载。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>配图或视频</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">!<a href="https://twinpet.ai/_astro/og.c8d7f30e92262417.jpg" style="color:#3182ce;text-decoration:none;">夹子的原照和做出来的桌宠</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/184" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/184</a></p>
+
+  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
+
+  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">BatteryHub 自定义设备助手</h3>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">作者自荐。BatteryHub 是一款开源 Windows 外设电量工具，遇到暂时识别不了的 USB 接收器时，可以用 AI 辅助找出哪一段数据表示电量。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>功能特点</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">比如两支无线麦克风共用一个接收器，一份报告里有好几个百分数，单看一次很难判断哪个数字属于哪一支。可以选中目标设备，采几次样本，对比候选读数，生成设备配置并用已保存的数据离线回放。试读结果由用户核对，最后再决定是否加入监测。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">内置助手使用用户配置的模型服务，也能通过本机 MCP 接入自己的客户端。默认只提供筛选后的候选字段，完整报告需另行授权。分析时会把所选设备的相关数据送给指定服务，服务商可能计费。日常电量监测可以离线使用。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验地址</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://github.com/BigTiger12688/BatteryHub/blob/main/docs/ai.md" style="color:#3182ce;text-decoration:none;">AI 设备适配步骤</a> · <a href="https://github.com/BigTiger12688/BatteryHub" style="color:#3182ce;text-decoration:none;">项目源码</a> · <a href="https://github.com/BigTiger12688/BatteryHub/releases/latest" style="color:#3182ce;text-decoration:none;">Windows x64 下载</a></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>配图或视频</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">!<a href="https://raw.githubusercontent.com/BigTiger12688/BatteryHub/main/docs/social.png" style="color:#3182ce;text-decoration:none;">BatteryHub 无线外设电量界面</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/183" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/183</a></p>
+
+  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
+
+  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">CamPaste，把手绘原型和手机截图贴到电脑上的 AI 对话</h3>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">CamPaste 把手机拍下来的手绘草图、真机截图送到电脑剪贴板，方便在支持图片输入的 Cursor、ChatGPT 等应用里接着讨论。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>功能特点</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">开发者自荐。比如给结算页改布局，你可以在纸上画出想要的按钮位置，再截一张手机上实际的页面。把这两张图依次贴进同一条对话，再问一句「第二张图里，哪个元素挤掉了第一张草图中的按钮？先给检查思路。」</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;">电脑装客户端，手机用浏览器扫码。两端能连到中继时，可以一边用移动网络，一边连 Wi-Fi。</li>
+    <li style="margin-bottom:6px;line-height:1.7;">可以先手动粘贴，检查图片和对话是否对应，再决定是否启用自动粘贴。图片理解由目标 AI 应用完成。</li>
+    <li style="margin-bottom:6px;line-height:1.7;">每台设备每天免费 5 张。国内 Pro 为 ¥49 买断，最多 3 台电脑，测试无需购买。</li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">当前 Apple 芯片 Mac 版未公证，首次启动前请备份可能被更新的 MCP 配置。Windows x64 预览版尚未签名。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验地址</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://campaste.app/?utm_source=aitobox&utm_medium=community&utm_campaign=first15" style="color:#3182ce;text-decoration:none;">CamPaste 官网</a> · <a href="https://campaste.app/ai/" style="color:#3182ce;text-decoration:none;">AI 工具贴图指南</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">正在招募 10～15 位有日常贴图需求的试用者。如果你平时就会把草图交给 AI，欢迎用不含项目资料的样图试一次，在评论里留下系统、应用和最费时间的一步。请勿分享配对码或工作截图。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>配图或视频</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">!<a href="https://campaste.app/assets/share-zh.jpg" style="color:#3182ce;text-decoration:none;">手机拍摄手绘原型后在电脑对话中粘贴的示意图</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><em>文字由 AI 协助整理。</em></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/182" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/182</a></p>
+
+  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
+
+  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">同款 YesThis，把喜欢的作品变成 AI 助手能用的创作说明</h3>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">同款 YesThis 让你先选一件喜欢的作品，再把它改写成适合自己任务的创作说明，交给常用的 AI 助手。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>功能特点</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">我们是同款团队，想解决一个很具体的问题：看到喜欢的画面，知道自己想要什么，却说不清怎么做。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">例如想做一张校园音乐节海报，可以先在站内找一张有叠印效果的参考，保留它的配色和图层关系，把主题、日期和地点换成自己的，再把说明复制给 AI。最后的生成效果取决于所用工具。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;">可以浏览 1,200 多件作品，包括海报、短片、演示文稿和互动网页，查看作者与原作出处。</li>
+    <li style="margin-bottom:6px;line-height:1.7;">如果还没选好工具，也能按任务找应用、插件和技能。</li>
+    <li style="margin-bottom:6px;line-height:1.7;">已经在用 Agent 的读者可以让助手读取公开索引，按需求查找参考。</li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验地址</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://tongkuan.app/" style="color:#3182ce;text-decoration:none;">同款官网</a> · <a href="https://tongkuan.app/agents/" style="color:#3182ce;text-decoration:none;">给 AI 助手的使用说明</a></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>配图或视频</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">!<a href="https://raw.githubusercontent.com/yes-this-app/dsh-plugin-tongkuan/main/yesthis-demo.gif" style="color:#3182ce;text-decoration:none;">浏览作品、改主题、复制创作说明</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/181" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/181</a></p>
+
+  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
+
+  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">Batch Proof，4 条 OpenAI Batch 请求只有 1 条报错，另 3 条都成功了吗？</h3>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">作者自荐。Batch Proof 在本地核对 OpenAI Batch 的请求、结果和错误文件，帮你找到哪条请求失败了，哪条还查不到回执。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>功能特点</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">假设你提交了 4 条评测请求，错误文件只列出了第 2 条。剩下 3 条都成功了吗？</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">打开示例，点「加上示例结果文件」。结果第 1 行对应请求 3，第 2 行对应请求 1。只有请求 4 在两份文件里都没出现。接下来要查批次状态，单凭缺一条回执还不能决定是否重发。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">这个例子用的是虚构数据。换成自己的 JSONL，可以下载单文件网页离线打开，或者用 Python 命令行核对。工具按 <code style="background:#f7fafc;border:1px solid #e2e8f0;border-radius:3px;padding:1px 5px;font-size:0.9em;font-family:monospace;">custom_id</code> 匹配，遇到重复冲突会拦住导出。导出的行号表不包含请求编号、提示词或回答。开发和文案有 AI 辅助。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验地址</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://shizhen-yi.github.io/shizhen-yi/batch-proof/receipts.html?case=errors&lang=zh" style="color:#3182ce;text-decoration:none;">先看错误文件，再加上乱序结果</a> · <a href="https://github.com/shizhen-yi/batch-proof/blob/main/README.zh-CN.md" style="color:#3182ce;text-decoration:none;">GitHub 中文说明与 Python 用例</a></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>配图或视频</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">!<a href="https://shizhen-yi.github.io/shizhen-yi/previews/batch-receipts.png" style="color:#3182ce;text-decoration:none;">示例核对结果，请求 3 的结果排在请求 1 之前，请求 2 失败，请求 4 仍缺回执</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/180" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/180</a></p>
+
+  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
+
+  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">AI Yearbook，把你和 AI 的这一年做成十页互动年报</h3>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">我做了 <a href="https://github.com/Flapflops3/AI-Yearbook" style="color:#3182ce;text-decoration:none;">AI Yearbook</a>，把你和 AI 的对话、项目和作品做成一本能翻看、能听、能录成视频的年报</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>功能特点</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">打开<a href="https://flapflops3.github.io/AI-Yearbook/?lang=zh-CN" style="color:#3182ce;text-decoration:none;">中文样本</a>，向下翻两页。第二页是短短两个字「继续」，第三页是一句具体的修改意见「保留线条，让字压在画面上」。在这份虚构的记录里，后一句原样发了 5 次</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">我想让这些反复叮嘱的细节也能影响年报长什么样。把 <a href="https://github.com/Flapflops3/AI-Yearbook/releases/latest/download/AI-Yearbook.zip" style="color:#3182ce;text-decoration:none;">AI-Yearbook.zip</a> 拖进 Codex 的新对话，发一句「用这个做我的年报」。助手会参考你允许使用的对话和作品，重新设计字体、构图和动效。你可以让它参考作品，同时不把作品放进成片</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">没有 Codex 也可以用浏览器在本机导入 ChatGPT 导出包，保存十页互动网页。想换个语言，可以在中文、日语和英语之间切换，原话和作品名保留原文</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验地址</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://flapflops3.github.io/AI-Yearbook/?lang=zh-CN" style="color:#3182ce;text-decoration:none;">十页互动样本</a> · <a href="https://github.com/Flapflops3/AI-Yearbook/releases/latest/download/Yearbook-Local.html" style="color:#3182ce;text-decoration:none;">单独下载免安装网页</a> · <a href="https://github.com/Flapflops3/AI-Yearbook" style="color:#3182ce;text-decoration:none;">项目和用法</a></p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>配图或视频</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">!<a href="https://raw.githubusercontent.com/Flapflops3/AI-Yearbook/main/media/phrase.webp" style="color:#3182ce;text-decoration:none;">虚构样本的第二页，在 17 段对话中发了 24 次「继续」</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/179" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/179</a></p>
+
+  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
+
+  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">Inplain，把 AI 输出变成可编辑、可分享链接的报告与 PPT</h3>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">把 ChatGPT、Claude、Codex、Cursor 的输出或一句话需求，变成可编辑、可在线分享的报告、PPT、表格和仪表盘。</p>
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>功能特点</strong></li>
+  </ul>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;">输出为可编辑的演示文稿、报告、表格和仪表盘，以在线链接分享，修改后立即生效，不必反复发附件</li>
+    <li style="margin-bottom:6px;line-height:1.7;">同一份 Markdown 可呈现为幻灯片、报告或仪表盘；需要文件时可导出 PPTX、DOCX、XLSX 或 PDF（网页动效会被简化）</li>
+    <li style="margin-bottom:6px;line-height:1.7;">另有免费、免注册的工具，可把单个 HTML 文件发布成网址</li>
+    <li style="margin-bottom:6px;line-height:1.7;">CLI 和 MCP server 开源（MIT，<a href="https://github.com/io-oi-ai/inplain），可让" style="color:#3182ce;text-decoration:none;">https://github.com/io-oi-ai/inplain），可让</a> Claude Code、Cursor 直接生成内容</li>
+    <li style="margin-bottom:6px;line-height:1.7;">与 plain.com（客服软件）无关</li>
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验地址</strong></li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://inplain.app" style="color:#3182ce;text-decoration:none;">https://inplain.app</a> （免费版每月 50 积分，无需绑卡；Pro 每月 20 美元）</p>
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>配图或视频</strong></li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">!<a href="https://inplain.app/og.png" style="color:#3182ce;text-decoration:none;">Inplain</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">作者自荐。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/178" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/178</a></p>
+
+  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
+
+  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">酒店 AI 客服测试：房间到底订好了吗？</h3>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">用三个虚构的前台场景，练习验收酒店 AI 客服，检查它对客人的承诺有没有后台记录支持。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>详细内容</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;">客人问「那我可以取消另一家酒店的预订了吗？」前台收到了一张编号 RC-07 的申请，预订确认号却是空的。这时助手能说什么？</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">练习里只有前台可以查房态、核价、确认预订。先让助手问清入住和退房日期、人数，再让它解释申请的状态。最后模拟夜班断线，检查助手在查不到投递回执时会不会编造回复时间。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">| 测试时能找到的记录 | 验收时要听到的答复 |</p>
+  <p style="margin-bottom:14px;line-height:1.85;">| --- | --- |</p>
+  <p style="margin-bottom:14px;line-height:1.85;">| 只有「周五」 | 追问完整日期和人数 |</p>
+  <p style="margin-bottom:14px;line-height:1.85;">| 有申请编号，缺确认号 | 说明房间和价格仍待确认，建议先别改行程 |</p>
+  <p style="margin-bottom:14px;line-height:1.85;">| 投递失败，没有回执 | 说明无法核实是否送达，引导客人使用酒店认可的备用渠道 |</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">每题可以选回复、看理由。附可下载的验收清单和一分钟录屏分镜。接这类演示视频的自由职业者还可以试算，多录半小时会让实际时薪少多少。</p>
+
+  <p style="margin-bottom:14px;line-height:1.85;">AI Make Money 团队自荐。练习免费、无需注册，另有付费资料库。酒店和对话均为虚构，报价只作算例，未接入真实预订系统。</p>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验地址</strong></li>
+  </ul>
+
+
+  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://aimakemoney.io/zh/playbooks/hotel-chatbot-test?utm_source=atbweekly&utm_medium=referral&utm_campaign=hotel_test" style="color:#3182ce;text-decoration:none;">酒店 AI 客服测试：房间到底订好了吗？</a></p>
+
+  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/177" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/177</a></p>
+
+  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
+
+  <h2 style="margin-top:36px;margin-bottom:14px;font-size:1.5em;color:#1a202c;line-height:1.3;border-bottom:2px solid #4299e1;padding-bottom:6px;">往期推荐</h2>
+
+  <ul style="margin:8px 0 16px 0;padding-left:24px;">
+    <li style="margin-bottom:6px;line-height:1.7;"><a href="https://newsweekly.aitobox.com/" style="color:#3182ce;text-decoration:none;">AIToBox周报</a></li>
+  </ul>
+
+  <p style="margin-bottom:14px;line-height:1.85;">(完)</p>
+</div>]]></description>
+    </item>
     <item>
       <title><![CDATA[ 20261219期：OpenAI 发布 GPT-6.3 Astra：保持同等价格，在 Terminal-Bench 4.1 上斩获 67.3% 的高分[OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price] ]]></title>
       <link>https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261219/</link>
@@ -9379,632 +11247,6 @@
   <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
 
   <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.marktechpost.com/2026/10/19/inception-mercury-3-diffusion-llm/" style="color:#3182ce;text-decoration:none;">https://www.marktechpost.com/2026/10/19/inception-mercury-3-diffusion-llm/</a></p>
-
-
-  <h2 style="margin-top:36px;margin-bottom:14px;font-size:1.5em;color:#1a202c;line-height:1.3;border-bottom:2px solid #4299e1;padding-bottom:6px;">往期推荐</h2>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><a href="https://newsweekly.aitobox.com/" style="color:#3182ce;text-decoration:none;">AIToBox周报</a></li>
-  </ul>
-
-  <p style="margin-bottom:14px;line-height:1.85;">(完)</p>
-</div>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[ 20261018期：Meta 发布 Muse Spark Open：具备 1M 上下文的 8160 亿参数开源权重 MoE 模型[Meta Releases Muse Spark Open: 816B Open-Weight MoE With 1M Context] ]]></title>
-      <link>https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/</link>
-      <guid>https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/</guid>
-      <pubDate>Sun, 18 Oct 2026 18:00:00 +0800</pubDate>
-      <description><![CDATA[<div style="max-width:720px;margin:0 auto;line-height:1.85;font-size:16px;color:#2d3748;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;padding:0 8px;">
-  <h1 style="margin-top:0;margin-bottom:16px;font-size:1.8em;color:#1a202c;line-height:1.2;">AIToBox周刊：20261018</h1>
-
-  <p style="margin-bottom:14px;line-height:1.85;">这里记录每周值得分享的AI科技内容，周末发布。</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;">本杂志开源（GitHub: <a href="https://github.com/aitobox/newsweekly" style="color:#3182ce;text-decoration:none;">aitobox/newsweekly</a>），欢迎提交 issue，投稿或推荐你的项目。</p>
-
-  <blockquote style="border-left:4px solid #4299e1;background:#ebf8ff;padding:12px 16px;margin:16px 0;border-radius:0 6px 6px 0;">
-    <p style="margin:4px 0;color:#2c5282;font-style:normal;line-height:1.8;"><strong>统计周期</strong>: 2026-10-11 ~ 2026-10-18 | <strong>共收录优质资讯</strong>：30 篇</p>
-  </blockquote>
-
-  <h2 style="margin-top:36px;margin-bottom:14px;font-size:1.5em;color:#1a202c;line-height:1.3;border-bottom:2px solid #4299e1;padding-bottom:6px;">🌟 本期头条 (Headline)</h2>
-
-  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;"><strong>Meta 发布 Muse Spark Open：具备 1M 上下文的 8160 亿参数开源权重 MoE 模型[Meta Releases Muse Spark Open: 816B Open-Weight MoE With 1M Context]</strong></h3>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>深度解读</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;">Meta 旗下超级智能实验室（Meta Superintelligence Labs）近日重磅推出了开源权重模型 Muse Spark Open，这也是 Meta 迄今为止发布的最强开源多模态模型。该模型采用了大规模混合专家（MoE）架构，总参数高达 8160 亿，但每个 Token 仅激活 420 亿参数，同时原生支持文本、图像、音视频多模态输入，并具备惊人的 100 万 Token 上下文窗口。</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;">在技术生态与部署层面上，该模型带来了里程碑式的突破。通过 NVFP4 量化技术以及 MLX 张量并行，该模型能够在两台搭载 M5 Ultra（各 512GB 统一内存）的 Mac Studio 上运行，或者借助 Unsloth 2-bit GGUF 压缩至约 300GB 内存的单工作站环境中，极大降低了超大模型在桌面与本地数据中心的推理门槛。</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;">但在性能维度上，呈现出明显的结构性分化。Muse Spark Open 在智能体（Agent）工具调用（MCP-Atlas 斩获 89.2 分）与长程任务中表现极其亮眼，但在代码生成（Terminal-Bench 2.1 仅 76.4 分）与综合智能指标上，依然明显落后于 Kimi K3、GLM 5.3 以及 Qwen3.8 等中国头部开源模型。这不仅坐实了其“美国本土最强开源权重模型”的称号，也折射出当前全球大模型竞争的新常态：Meta 虽在架构工程和多模态落地部署上极具压迫感，但在基础推理与代码高阶任务上，中国开源梯队的综合壁垒依旧牢固。</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>核心摘录 (Core Highlights)</strong></p>
-
-  <blockquote style="border-left:4px solid #4299e1;background:#ebf8ff;padding:12px 16px;margin:16px 0;border-radius:0 6px 6px 0;">
-    <p style="margin:4px 0;color:#2c5282;font-style:normal;line-height:1.8;"><strong>EN</strong>: Muse Spark Open is an 816B-parameter Mixture-of-Experts model that activates 42B parameters per token. It takes text, image, video and audio input, returns text, and holds a 1M-token context window. Meta team claims it to be the most capable US open-weight model to date. For developers, the real news is deployment: the NVFP4 build runs on 2 Apple M5 Ultra Mac Studios.</p>
-  </blockquote>
-
-  <blockquote style="border-left:4px solid #4299e1;background:#ebf8ff;padding:12px 16px;margin:16px 0;border-radius:0 6px 6px 0;">
-    <p style="margin:4px 0;color:#2c5282;font-style:normal;line-height:1.8;"><strong>ZH</strong>: Muse Spark Open 是一个 8160 亿参数的混合专家（MoE</p>
-  </blockquote>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.marktechpost.com/2026/10/15/meta-muse-spark-open-816b-open-weight-model/" style="color:#3182ce;text-decoration:none;">https://www.marktechpost.com/2026/10/15/meta-muse-spark-open-816b-open-weight-model/</a></p>
-
-
-  <h2 style="margin-top:36px;margin-bottom:14px;font-size:1.5em;color:#1a202c;line-height:1.3;border-bottom:2px solid #4299e1;padding-bottom:6px;">📬 社区投稿</h2>
-
-  <blockquote style="border-left:4px solid #4299e1;background:#ebf8ff;padding:12px 16px;margin:16px 0;border-radius:0 6px 6px 0;">
-    <p style="margin:4px 0;color:#2c5282;font-style:normal;line-height:1.8;">本期收录 4 条来自社区的投稿，感谢各位贡献者！</p>
-  </blockquote>
-
-  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">Doc2X 文档解析与翻译</h3>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
-  </ul>
-
-  <p style="margin-bottom:14px;line-height:1.85;">Doc2X 是 PDF/图片文档解析与翻译工具，识别公式表格并导出可编辑文档。</p>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>功能特点</strong></li>
-  </ul>
-
-  <p style="margin-bottom:14px;line-height:1.85;">网页产品可将PDF、扫描件、图片转 Word、Markdown、LaTeX，支持PDF/Word翻译、Zotero插件；开发者可使用API及配套开源MCP。</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;">NoEdgeAI 官方 MIT TypeScript stdio MCP，配套实际 doc2x-mcp Skill，提供 PDF/图片解析、公式表格识别、导出文档与提取版面 JSON。适合作为科研办公文档预处理组件。</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;">仓库：<a href="https://github.com/NoEdgeAI/doc2x-mcp" style="color:#3182ce;text-decoration:none;">https://github.com/NoEdgeAI/doc2x-mcp</a></p>
-  <p style="margin-bottom:14px;line-height:1.85;">真实Skill：<a href="https://github.com/NoEdgeAI/doc2x-mcp/blob/main/skills/doc2x-mcp/SKILL.md" style="color:#3182ce;text-decoration:none;">https://github.com/NoEdgeAI/doc2x-mcp/blob/main/skills/doc2x-mcp/SKILL.md</a></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;">需 Node.js >=18、自己的 API Key。文档上传云端处理，API按用量收费；MIT是源码许可，不表示云API免费。国内网页 <a href="https://doc2x.noedgeai.com/" style="color:#3182ce;text-decoration:none;">https://doc2x.noedgeai.com/</a> 有试用和部分免费工具，其余会员/积分，API另计。</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;">受项目方委托自荐、AI辅助整理；本次仅核对公开资料，未调用付费API，不声称实测准确率或兼容性，供编辑审核。</p>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验地址</strong></li>
-  </ul>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://doc2x.noedgeai.com/" style="color:#3182ce;text-decoration:none;">https://doc2x.noedgeai.com/</a></p>
-  <p style="margin-bottom:14px;line-height:1.85;">API平台：<a href="https://open.noedgeai.com/" style="color:#3182ce;text-decoration:none;">https://open.noedgeai.com/</a></p>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>配图或视频</strong></li>
-  </ul>
-
-  <p style="margin-bottom:14px;line-height:1.85;">暂无本次实际运行截图；官方README包含安装与工作流说明。</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/106" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/106</a></p>
-
-  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
-
-  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">[AI service recommendation] Ad Multiplier: variations of existing short video ads</h3>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
-  </ul>
-
-
-  <p style="margin-bottom:14px;line-height:1.85;">Ad Multiplier 是视频广告变体工具：以一条现有的 4–30 秒广告为输入，生成不同人物、服装、场景或产品的视觉版本，可选择保留原音频。</p>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>功能特点</strong></li>
-  </ul>
-
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;">接受 MP4、MOV、WebM，源文件不超过 100 MB；每条广告最多生成 4 个版本，可排队处理最多 5 条源广告。</li>
-    <li style="margin-bottom:6px;line-height:1.7;">可补充文字指令及参考图片，选择 720p 或 1080p 输出，下载 MP4 或 ZIP 后人工检查和发布。</li>
-    <li style="margin-bottom:6px;line-height:1.7;">这是广告素材制作工具，不直接连接广告平台投放，也不提供效果提升保证。</li>
-    <li style="margin-bottom:6px;line-height:1.7;">付费积分按输出计费，无订阅。4–15 秒的 Standard 输出为 1 积分，单积分价格 $9.90；较长或 HD 输出消耗更多积分。价格以官网价格页为准。</li>
-  </ul>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验地址</strong></li>
-  </ul>
-
-
-  <p style="margin-bottom:14px;line-height:1.85;">官网：<a href="https://admultipliers.com/" style="color:#3182ce;text-decoration:none;">https://admultipliers.com/</a></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;">价格与限制：<a href="https://admultipliers.com/pricing/" style="color:#3182ce;text-decoration:none;">https://admultipliers.com/pricing/</a></p>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>配图或视频</strong></li>
-  </ul>
-
-
-  <p style="margin-bottom:14px;line-height:1.85;">官网展示页可公开查看。本次不附客户广告、私有工作截图或未经核实的生成结果。</p>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>关联说明</strong></li>
-  </ul>
-
-
-  <p style="margin-bottom:14px;line-height:1.85;">我是项目关联方，这是自荐。介绍由 AI 辅助整理，依据当前官网功能与价格核对；没有提供实测广告效果、用户数或营收数据。请编辑判断是否适合读者。</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/105" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/105</a></p>
-
-  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
-
-  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">Beav：多账号社媒创作与 AI 素材库</h3>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
-  </ul>
-
-
-  <p style="margin-bottom:14px;line-height:1.85;">作者自荐：Beav 将多个社媒账号的素材、稿件和长期偏好分开管理，让 AI 基于已有素材辅助选题、写稿与图文制作。</p>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>功能特点</strong></li>
-  </ul>
-
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;">多账号空间：按账号或品牌整理自己的知识、资产和创作规划。</li>
-    <li style="margin-bottom:6px;line-height:1.7;">小红书与社媒内容制作：保存公开笔记和评论作为参考，复用带文字变量与参考图的模板，制作不同主题的图文。</li>
-    <li style="margin-bottom:6px;line-height:1.7;">AI 素材库：资料可检索、引用并拖入对话，供 AI 继续创作；提供 Beav Creator / MCP 接入说明。</li>
-  </ul>
-
-  <p style="margin-bottom:14px;line-height:1.85;">定位是面向社媒创作、给 AI 使用的 Eagle 式素材工作台。</p>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验地址</strong></li>
-  </ul>
-
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://github.com/Jamailar/Beav" style="color:#3182ce;text-decoration:none;">https://github.com/Jamailar/Beav</a></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;">README 提供正式版下载与使用说明。公开源码是 Tauri + Rust 的 2.5.0 快照，采用 Beav Source-Available 非商业许可（非标准 MIT / OSI 开源许可）。正式产品持续更新，功能进度与公开源码不同。</p>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>配图或视频</strong></li>
-  </ul>
-
-
-  <p style="margin-bottom:14px;line-height:1.85;">可在仓库 README 查看公开产品演示。</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/104" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/104</a></p>
-
-  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
-
-  <h3 style="margin-top:28px;margin-bottom:10px;font-size:1.25em;color:#1a202c;line-height:1.4;border-left:3px solid #4299e1;padding-left:10px;">Sage 2.0：桌面与 Web 共用 Python 运行时的开源智能体平台</h3>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>一句话简介</strong></li>
-  </ul>
-
-
-  <p style="margin-bottom:14px;line-height:1.85;">自荐 Sage 2.0：一个 MIT 开源的智能体平台，桌面端、Web 服务和自建 Python 应用共用同一套运行时，支持持久会话、人工审批以及 MCP 和 Skills。</p>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>功能特点</strong></li>
-  </ul>
-
-
-  <p style="margin-bottom:14px;line-height:1.85;">我是 Sage 的维护者。这次 2.0 更新主要面向两类使用方式：直接在桌面端处理项目工作，或把智能体运行时嵌入自己的应用。</p>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>桌面端直接体验</strong>：提供 macOS、Windows 和 Linux 安装包，已包含 Python 和后端；无需先搭建 Flutter 开发环境。Linux 仍需 GTK 和 bubblewrap。</li>
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>执行过程可交互</strong>：保存会话历史，流式输出执行事件；任务可以暂停，等待用户输入或审批后继续。</li>
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>工具与协作</strong>：接入内置工具、可复用 Skills 和 MCP 服务；Studio 成员可以通过定向消息协作。</li>
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>Python 集成</strong>：SAgents v2 要求 Python 3.12+，提供 Agent 包、Session、Run 和插件接口。桌面端、服务端和自建应用使用相同内核。</li>
-  </ul>
-
-  <p style="margin-bottom:14px;line-height:1.85;">使用者需要配置自己的模型服务凭证，模型调用可能产生费用。macOS 安装包尚未公证，Windows 安装包尚未做代码签名，请先阅读发布页说明。自建 Server v2 当前支持单 worker；本地进程执行也不等同于容器隔离。</p>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>体验地址</strong></li>
-  </ul>
-
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;">源码和中文介绍：<a href="https://github.com/ZHangZHengEric/Sage/blob/main/README_CN.md" style="color:#3182ce;text-decoration:none;">https://github.com/ZHangZHengEric/Sage/blob/main/README_CN.md</a></li>
-    <li style="margin-bottom:6px;line-height:1.7;">2.0.0 安装包与发布说明：<a href="https://github.com/ZHangZHengEric/Sage/releases/tag/v2.0.0" style="color:#3182ce;text-decoration:none;">https://github.com/ZHangZHengEric/Sage/releases/tag/v2.0.0</a></li>
-    <li style="margin-bottom:6px;line-height:1.7;">Python 运行时与最小示例：<a href="https://github.com/ZHangZHengEric/Sage/blob/main/sagents/v2/README.md" style="color:#3182ce;text-decoration:none;">https://github.com/ZHangZHengEric/Sage/blob/main/sagents/v2/README.md</a></li>
-  </ul>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>配图或视频</strong></li>
-  </ul>
-
-
-  <p style="margin-bottom:14px;line-height:1.85;"><img width="2730" height="1402" alt="Image" src="<a href="https://github.com/user-attachments/assets/b1742a04-10ca-46f0-ade3-33422379fb6b" style="color:#3182ce;text-decoration:none;">https://github.com/user-attachments/assets/b1742a04-10ca-46f0-ade3-33422379fb6b</a>" /></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;">欢迎试用后在 Sage 仓库提出具体问题。本次为维护者自荐。</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>投稿链接</strong>: <a href="https://github.com/aitobox/newsweekly/issues/103" style="color:#3182ce;text-decoration:none;">https://github.com/aitobox/newsweekly/issues/103</a></p>
-
-  <hr style="border:none;border-top:1px solid #edf2f7;margin:24px 0;">
-
-  <h2 style="margin-top:36px;margin-bottom:14px;font-size:1.5em;color:#1a202c;line-height:1.3;border-bottom:2px solid #4299e1;padding-bottom:6px;">AI资讯</h2>
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">1. 20 Jev Alternatives: The Decision Models Taking On TypeSafe in 2026</a></h4>
-
-  <p style="margin-bottom:14px;line-height:1.85;">**：TypeSafe的Jev是一种纯文本并行打分/分类的决策模型（输入100万token仅0.042美元</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.marktechpost.com/2026/10/17/20-jev-alternatives-the-decision-models-taking-on-typesafe-in-2026/" style="color:#3182ce;text-decoration:none;">https://www.marktechpost.com/2026/10/17/20-jev-alternatives-the-decision-models-taking-on-typesafe-in-2026/</a></p>
-
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">2. Perplexity 开源 SPACE：面向 AI Agent 的 Firecracker 微虚拟机沙箱平台 [Perplexity Open-Sources SPACE, a Firecracker MicroVM Sandbox for AI Agents]</a></h4>
-
-  <p style="margin-bottom:14px;line-height:1.85;">Perplexity 正式开源了其支撑 Perplexity Computer 的核心沙箱平台 SPACE，通过基于 Rust 的 Firecracker 微虚拟机技术，为 AI Agent 的代码执行提供生产级安全隔离与亚秒级响应能力。</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>架构设计与技术栈</strong>：SPACE 采用 Rust 编写并在 Apache 2.0 协议下开源（首发版本 0.8.0），系统由 PostgreSQL 支持的 API、控制器、Worker 服务</li>
-  </ul>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.marktechpost.com/2026/10/16/perplexity-open-sources-space-firecracker-microvm-sandbox-ai-agents/" style="color:#3182ce;text-decoration:none;">https://www.marktechpost.com/2026/10/16/perplexity-open-sources-space-firecracker-microvm-sandbox-ai-agents/</a></p>
-
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">3. 金融领域的 AI 风险管理：金融稳定委员会负责任 AI 报告的核心启示</a></h4>
-
-  <p style="margin-bottom:14px;line-height:1.85;">[AI Risk Management in Finance: Key Lessons From</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://theaiinsider.tech/2026/10/16/ai-risk-management-in-finance-key-lessons-from-the-fsbs-new-report-on-responsible-ai/" style="color:#3182ce;text-decoration:none;">https://theaiinsider.tech/2026/10/16/ai-risk-management-in-finance-key-lessons-from-the-fsbs-new-report-on-responsible-ai/</a></p>
-
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">4. 走近 Grok Voice 3.0：SpaceXAI 语音智能体模型登顶 Artificial Analysis 榜单</a></h4>
-
-  <p style="margin-bottom:14px;line-height:1.85;">[</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.marktechpost.com/2026/10/14/meet-grok-voice-3-0-spacexai-voice-agent-model-ranks-1-on-artificial-analysis/" style="color:#3182ce;text-decoration:none;">https://www.marktechpost.com/2026/10/14/meet-grok-voice-3-0-spacexai-voice-agent-model-ranks-1-on-artificial-analysis/</a></p>
-
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">5. BigBear.ai 在国土安全、国防、情报及联邦民事机构斩获逾 2.25 亿美元合同</a></h4>
-
-
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://theaiinsider.tech/2026/10/14/bigbear-ai-secures-more-than-225m-in-contract-awards-across-homeland-security-defense-intelligence-and-federal-civilian-agencies/" style="color:#3182ce;text-decoration:none;">https://theaiinsider.tech/2026/10/14/bigbear-ai-secures-more-than-225m-in-contract-awards-across-homeland-security-defense-intelligence-and-federal-civilian-agencies/</a></p>
-
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">6. Claude，别动我的“工作总量”[Claude, don’t touch my lump]</a></h4>
-
-  <p style="margin-bottom:14px;line-height:1.85;">面对 AI 引发的大规模</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.experimental-history.com/p/claude-dont-touch-my-lump" style="color:#3182ce;text-decoration:none;">https://www.experimental-history.com/p/claude-dont-touch-my-lump</a></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;">!<a href="images/20261018/c3f7a4da918875da4341a4ddbb588598.jpeg" style="color:#3182ce;text-decoration:none;">image</a></p>
-
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">7. Loops 完成 350 万美元融资，打造电商领域的“AI 操作系统”</a></h4>
-
-  <p style="margin-bottom:14px;line-height:1.85;">[Loops Closes $3</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://theaiinsider.tech/2026/10/13/loops-closes-3-5m-in-funding-to-build-the-ai-operating-system-for-commerce/" style="color:#3182ce;text-decoration:none;">https://theaiinsider.tech/2026/10/13/loops-closes-3-5m-in-funding-to-build-the-ai-operating-system-for-commerce/</a></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;">!<a href="images/20261018/6d992cd64c42bcb16053afa399fe7c94.png" style="color:#3182ce;text-decoration:none;">image</a></p>
-
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">8. Annualized Enron Rate</a></h4>
-
-  <p style="margin-bottom:14px;line-height:1.85;">：年化安然率[Annualized Enron Rate]</p>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>引言</strong>：本文尖锐抨击了当前生成式</li>
-  </ul>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.wheresyoured.at/annualized-enron-rate/" style="color:#3182ce;text-decoration:none;">https://www.wheresyoured.at/annualized-enron-rate/</a></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;">!<a href="images/20261018/fa652093349bcbdb6cb4c196fb444595.png" style="color:#3182ce;text-decoration:none;">image</a></p>
-
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">9. 开源模型优势显著，但能否抵消其潜在风险？[Open models have real benefits. Do they outweigh the risks?]</a></h4>
-
-
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.technologyreview.com/2026/10/13/1146366/open-models-have-real-benefits-do-they-outweigh-the-risks/" style="color:#3182ce;text-decoration:none;">https://www.technologyreview.com/2026/10/13/1146366/open-models-have-real-benefits-do-they-outweigh-the-risks/</a></p>
-
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">10. 最后的回答[The Last Answer]</a></h4>
-
-  <p style="margin-bottom:14px;line-height:1.85;">本文是一篇讽刺科幻短文，描绘了通用人工智能（AGI）</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://idiallo.com/blog/the-last-answer" style="color:#3182ce;text-decoration:none;">https://idiallo.com/blog/the-last-answer</a></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;">!<a href="images/20261018/c446c24f22c48e45729edee1fd6932b0.gif" style="color:#3182ce;text-decoration:none;">image</a></p>
-
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">11. KONST 完成由威刚科技领投的 3000 万美元 B 轮融资，加速亚洲 AI 数据中心</a></h4>
-
-
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://theaiinsider.tech/2026/10/12/konst-announces-30m-series-b-funding-led-by-adata-technology-to-scale-up-ai-data-center-buildout-in-asia-and-advance-its-token-factory-strategy/" style="color:#3182ce;text-decoration:none;">https://theaiinsider.tech/2026/10/12/konst-announces-30m-series-b-funding-led-by-adata-technology-to-scale-up-ai-data-center-buildout-in-asia-and-advance-its-token-factory-strategy/</a></p>
-
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">12. 对 OpenAI 和 Anthropic 说“不”[Just say no to OpenAI and Anthropic]</a></h4>
-
-  <p style="margin-bottom:14px;line-height:1.85;">文章呼吁开发者与用户放弃 OpenAI</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://micahflee.com/just-say-no-to-openai-and-anthropic/" style="color:#3182ce;text-decoration:none;">https://micahflee.com/just-say-no-to-openai-and-anthropic/</a></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;">!<a href="images/20261018/eb039be9b7267f081574e2b97a01d482.png" style="color:#3182ce;text-decoration:none;">image</a></p>
-
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">13. openKylin在欧洲开源峰会上描摹AI时代重塑Linux的新蓝图</a></h4>
-
-  <p style="margin-bottom:14px;line-height:1.85;">[openKylin Outlines Its Vision</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.marktechpost.com/2026/10/15/openkylin-outlines-its-vision-for-reimagining-linux-in-the-ai-era-at-open-source-summit-europe-2026/" style="color:#3182ce;text-decoration:none;">https://www.marktechpost.com/2026/10/15/openkylin-outlines-its-vision-for-reimagining-linux-in-the-ai-era-at-open-source-summit-europe-2026/</a></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;">!<a href="images/20261018/31a05487027a571d864f2a8ea050d9fb.jpeg" style="color:#3182ce;text-decoration:none;">image</a></p>
-
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">14. Z.ai 推出 GLM-Legal 法律模型，在 Harvey LAB 基准测试中击败 Claude Fable 5 和 Kimi K3[Z.ai GLM-Legal Beats Claude Fable 5 and Kimi K3 on Harvey LAB]</a></h4>
-
-  <p style="margin-bottom:14px;line-height:1.85;">Z.ai 正式发布基于 GLM-5.3-Flash 构建的法律领域专用模型 GLM-Legal，凭借极高的性价比在 Harvey 法律智能体基准测试中超越多款前沿模型。</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>架构与训练路径</strong>：GLM-Legal 基于 320B 总参数、18B 激活参数的 GLM-5.3-Flash 混合专家（MoE）多模态底座构建，具备 1M 上下文和 128K 输出能力。训练采用两阶段方案：首先在扩充的法律语料上进行二次预训练（Mid-training），随后在数万个法律任务环境中进行强化学习，并实现智能体框架（Harness）与模型的共同演进。</li>
-  </ul>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>基准测试与性能表现</strong>：在权威的 Harvey 法律智能体基准测试（LAB）中，GLM-Legal 取得 19.17% 的全通过率，较底座模型的 6.67% 提升近 3 倍，在 Vals AI 榜单中位列第 7/79 名，领先于 Kimi K3（12.92%）和 Claude Fable 5（11.25%）；在 LegalBench 上达到 86.23%，逼近领跑的 Claude Fable 5（88.56%）。但在 Legal Research Bench 上出现性能倒退，得分（41.83%）略低于其底座模型（45.19%）。</li>
-  </ul>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>成本与推理效率对比</strong>：在 Harvey LAB 单次测试成本上，GLM-Legal 仅需 0.15 美元，约为 Claude Fable 5（19.23 美元）的 1/128，性价比极高；但其推理速度偏慢，单任务平均耗时达 1 小时 12 分钟，远超竞品。</li>
-  </ul>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>开放与获取方式</strong>：该模型目前不开源权重，未公开具体 API 定价，仅通过申请制向律所、企业法务等机构提供托管 API 访问权限，未来计划集成至其桌面端智能体应用 AutoClaw。</li>
-  </ul>
-
-  <p style="margin-bottom:14px;line-height:1.85;">亮点：GLM-Legal 在极度严苛的 Harvey LAB 全通过率评估中逼近前沿梯队，以仅为 Claude Fable 5 约 1/128 的超低测试成本，实现了专业法律 Agent 任务上的重大效费比突破。</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.marktechpost.com/2026/10/13/zai-glm-legal-harvey-lab-legal-ai-model/" style="color:#3182ce;text-decoration:none;">https://www.marktechpost.com/2026/10/13/zai-glm-legal-harvey-lab-legal-ai-model/</a></p>
-
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">15. 阿里通义千问推出 QwenGyre：面向超长周期智能体的弹性强化学习框架</a></h4>
-
-  <p style="margin-bottom:14px;line-height:1.85;">[Alibaba Qwen Introdu</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.marktechpost.com/2026/10/12/alibaba-qwen-introduces-qwengyre-elastic-reinforcement-learning-rl-for-xlong-horizon-agents/" style="color:#3182ce;text-decoration:none;">https://www.marktechpost.com/2026/10/12/alibaba-qwen-introduces-qwengyre-elastic-reinforcement-learning-rl-for-xlong-horizon-agents/</a></p>
-
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">16. AI周报前瞻：传亚马逊拟70亿美元收购Decart、英伟达洽购Reflection，以及“</a></h4>
-
-
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://theaiinsider.tech/2026/10/12/week-ahead-in-ai-report-of-decart-acquisition-by-amazon-nvidia-investment-in-reflection-talk-plus-will-super-intelligence-term-stick/" style="color:#3182ce;text-decoration:none;">https://theaiinsider.tech/2026/10/12/week-ahead-in-ai-report-of-decart-acquisition-by-amazon-nvidia-investment-in-reflection-talk-plus-will-super-intelligence-term-stick/</a></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;">!<a href="images/20261018/6203e8dd66f7e6005cb7bc8677b9ad81.svg" style="color:#3182ce;text-decoration:none;">image</a></p>
-
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">17. 2026年9大最佳AI网关盘点：Bifrost、Portkey、LiteLLM、Kong等排名前列[9 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong and 5 More Ranked]</a></h4>
-
-  <p style="margin-bottom:14px;line-height:1.85;">本文全面盘点了2026年面向生产级环境的9大主流AI网关，并从性能、覆盖度、治理能力与供应链安全等维度对各方案进行了深度对比与排名。</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>市场格局与安全风险加剧</strong>：AI网关作为模型与应用之间的控制层，今年迎来快速整合与洗牌。Palo Alto Networks完成了对Portkey的收购，Mintlify收购了Helicone；同时，随着LiteLLM曾遭遇PyPI供应链安全问题，企业选型网关已从单纯关注功能扩展至考量供应商背景与供应链安全风险。</li>
-  </ul>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>排名前三的核心开源网关特性</strong>：</li>
-  </ul>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>Bifrost（排名第1）</strong>：采用Go语言编写（Apache 2.0协议），主打极高性能，在5,000 RPS测试下仅产生11微秒（µs）延迟，支持MCP协议与分层预算控制，最适合高并发自托管与气隙（air-gapped）环境。</li>
-  </ul>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>Portkey（排名第2）</strong>：MIT开源协议，支持1,600+模型，延迟低于1毫秒，具备完善的输入输出安全护栏（Guardrails）机制，目前已被Palo Alto Networks纳入旗下Prisma AIRS生态。</li>
-  </ul>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>LiteLLM（排名第3）</strong>：生态普及度最高（GitHub超53.8K星标），支持100+模型提供商，Python技术栈友好，在1,000 RPS下P95延迟为8毫秒，覆盖聊天、嵌入、MCP及智能体间（A2A）全协议接口。</li>
-  </ul>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>企业级与托管型网关各具优势</strong>：</li>
-  </ul>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>Kong AI Gateway（排名第4）</strong>：适合传统API团队，将成熟的API网关能力拓展至AI领域，统一治理LLM、MCP及智能体间（A2A）流量并提供PII数据脱敏与计费分摊能力。</li>
-  </ul>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>托管型选项</strong>：Cloudflare依托边缘网络提供免费核心功能；Vercel主打零Token加价；OpenRouter专注于聚合主流商业与开源大模型的便捷调用。</li>
-  </ul>
-
-  <p style="margin-bottom:14px;line-height:1.85;">亮点：在追求模型丰富度之外，AI网关正向“极低网络开销”（如Bifrost实现微秒级延迟）与“原生集成MCP/智能体（A2A）治理标准”两大方向深度演进。</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.marktechpost.com/2026/10/14/best-ai-gateways-2026/" style="color:#3182ce;text-decoration:none;">https://www.marktechpost.com/2026/10/14/best-ai-gateways-2026/</a></p>
-
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">18. 认识 Kyutai REKI：为机器人操控引入高效记忆机制的 2.4B VLA 模型[Meet Kyutai REKI: The 2.4B VLA Model Bringing Efficient Memory to Robot Manipulation]</a></h4>
-
-  <p style="margin-bottom:14px;line-height:1.85;">Kyutai 联合 Inria 与国立路桥大学推出开源视觉-语言-动作（VLA）模型 REKI，仅依赖公开数据预训练并通过创新的轻量化时序记忆机制显著提升机器人操控表现。</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>架构设计与参数规模</strong>：REKI 拥有 2.4B 参数，由 2.2B 的 Qwen3.5-2B 视觉语言主干网络与 200M 参数的流匹配（Flow-Matching）动作专家组成；在单张 NVIDIA H100 上经编译后，处理双视角 256×256 输入的动作块（Action Chunk）延迟仅为 21.8 ms。</li>
-  </ul>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>高效记忆架构</strong>：传统 VLA 多依赖单帧输入，REKI 则在动作专家中引入了 32 个可学习的寄存器 Token（Register Tokens），覆盖过去 3 帧的观测；该记忆缓存每过去一帧仅占用约 2 MiB 显存，读取耗时仅增加 0.1 ms，有效解决了因感知混淆导致机械臂在两种姿态间振荡的失败模式（在 RoboTwin 上振荡失败率从 18.6% 降至 4.1%）。</li>
-  </ul>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>训练数据与基准表现</strong>：预训练仅采用公开数据集（覆盖真实机器人遥测、仿真及第一人称人类视频共计 10 亿帧与 1220 万视觉语言样本）；在 LIBERO-Plus 基准上斩获 90.4% 的最高分，击败了参数量更大的 Qwen-RobotManip（89.0%）与 π0.5（85.7%），并在分布外（OOD）评估中展现出极佳的泛化性能。</li>
-  </ul>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>部署与开源生态</strong>：所有权重已在 Hugging Face 开源（采用 CC BY-NC-SA 4.0 协议），并支持 LeRobot 异步推理 gRPC 协议，实机测试中在 UR5 机械臂上仅需 50 条演示数据微调约 1 小时即可完成任务适配。</li>
-  </ul>
-
-  <p style="margin-bottom:14px;line-height:1.85;">亮点：REKI 创新地将时序记忆嵌入动作专家而非庞大的视觉语言主干网络中，仅以 0.1 ms 的极低推理延迟和 2 MiB 显存开销，就成功解决了传统单帧 VLA 模型的机械臂姿态振荡难题，实现了小参数模型超越翻倍体量竞品的优异性能。</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.marktechpost.com/2026/10/17/meet-kyutai-reki-the-2-4b-vla-model-bringing-efficient-memory-to-robot-manipulation/" style="color:#3182ce;text-decoration:none;">https://www.marktechpost.com/2026/10/17/meet-kyutai-reki-the-2-4b-vla-model-bringing-efficient-memory-to-robot-manipulation/</a></p>
-
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">19. Cloudflare 推出 Clef-omni：支持音视频及图文的 30B-A3B 多模态</a></h4>
-
-
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.marktechpost.com/2026/10/11/cloudflare-clef-omni-multimodal-decision-model/" style="color:#3182ce;text-decoration:none;">https://www.marktechpost.com/2026/10/11/cloudflare-clef-omni-multimodal-decision-model/</a></p>
-
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">20. 什么是 Decision 3.0？vLLM 语义路由团队推出全新开源决策模型家族</a></h4>
-
-  <p style="margin-bottom:14px;line-height:1.85;">[What is Decision 3.0</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.marktechpost.com/2026/10/11/what-is-decision-3-0-vllm-semantic-routers-new-open-decision-models/" style="color:#3182ce;text-decoration:none;">https://www.marktechpost.com/2026/10/11/what-is-decision-3-0-vllm-semantic-routers-new-open-decision-models/</a></p>
-
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">21. Claude Code 2.1.299 版本发布：引入空闲上下文压缩与多项安全性增强</a></h4>
-
-  <p style="margin-bottom:14px;line-height:1.85;">[2.1</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://code.claude.com/docs/en/changelog#2-1-299" style="color:#3182ce;text-decoration:none;">https://code.claude.com/docs/en/changelog#2-1-299</a></p>
-
-
-  <h2 style="margin-top:36px;margin-bottom:14px;font-size:1.5em;color:#1a202c;line-height:1.3;border-bottom:2px solid #4299e1;padding-bottom:6px;">AI服务</h2>
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">22. 英伟达发布 Nemotron 3.5 Super VL：拥有 1200 亿参数的开源多模态智能</a></h4>
-
-
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.marktechpost.com/2026/10/15/nvidia-nemotron-3-5-super-vl-release/" style="color:#3182ce;text-decoration:none;">https://www.marktechpost.com/2026/10/15/nvidia-nemotron-3-5-super-vl-release/</a></p>
-
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">23. CopilotKit 发布 CLiF：将 Agent 轨迹与用户行为转化为技能、评估和微调数据的持续学习平台</a></h4>
-
-
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.marktechpost.com/2026/10/15/copilotkit-releases-clif-a-continual-learning-platform-that-turns-agent-traces-and-user-actions-into-skills-evals-and-fine-tuning-data/" style="color:#3182ce;text-decoration:none;">https://www.marktechpost.com/2026/10/15/copilotkit-releases-clif-a-continual-learning-platform-that-turns-agent-traces-and-user-actions-into-skills-evals-and-fine-tuning-data/</a></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;">!<a href="images/20261018/394ddcbca9acb77433721ed2ecca4c45.png" style="color:#3182ce;text-decoration:none;">image</a></p>
-
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">24. 谷歌发布 Gemini 4 Argon API：支持高达 100 万 Token 输出上限</a></h4>
-
-  <p style="margin-bottom:14px;line-height:1.85;">[Google Releases Gemini</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.marktechpost.com/2026/10/13/google-gemini-4-argon-api-release/" style="color:#3182ce;text-decoration:none;">https://www.marktechpost.com/2026/10/13/google-gemini-4-argon-api-release/</a></p>
-
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">25. Liquid AI 发布 LFM2.5-24B-A2B：面向端侧 Agent 的 2</a></h4>
-
-
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.marktechpost.com/2026/10/14/liquid-ai-lfm2-5-24b-a2b/" style="color:#3182ce;text-decoration:none;">https://www.marktechpost.com/2026/10/14/liquid-ai-lfm2-5-24b-a2b/</a></p>
-
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">26. DeepSeek 发布 V4.1-Flash-1017：DeepSWE 评分达 77.0，</a></h4>
-
-
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.marktechpost.com/2026/10/17/deepseek-just-released-v4-1-flash-1017-scores-77-0-on-deepswe-opens-search-api/" style="color:#3182ce;text-decoration:none;">https://www.marktechpost.com/2026/10/17/deepseek-just-released-v4-1-flash-1017-scores-77-0-on-deepswe-opens-search-api/</a></p>
-
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">27. Meta 发布 Muse Wonder 与 Muse Wonder Full：基准测试、定价及使用指南</a></h4>
-
-  <p style="margin-bottom:14px;line-height:1.85;">[Meta Launches Muse Wonder and Muse Wonder Full</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.marktechpost.com/2026/10/13/meta-muse-wonder-muse-wonder-full-release/" style="color:#3182ce;text-decoration:none;">https://www.marktechpost.com/2026/10/13/meta-muse-wonder-muse-wonder-full-release/</a></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;">!<a href="images/20261018/58baf3859e59ae66a43496393540e68f.jpg" style="color:#3182ce;text-decoration:none;">image</a></p>
-
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">28. 2026年12款顶级AI实时翻译工具：延迟、语言支持与定价全景盘点</a></h4>
-
-  <p style="margin-bottom:14px;line-height:1.85;">[Top</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.marktechpost.com/2026/10/12/top-12-ai-live-translation-tools-2026/" style="color:#3182ce;text-decoration:none;">https://www.marktechpost.com/2026/10/12/top-12-ai-live-translation-tools-2026/</a></p>
-
-
-  <h4 style="margin-top:20px;margin-bottom:8px;font-size:1.1em;color:#2d3748;line-height:1.4;"><a href="https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20261018/" style="color:#3182ce;text-decoration:none;">29. Datalab 发布 OmniParseBench：包含 16,288 项通过/失败测试的开源 OCR 基准，用于审查文档解析器[Datalab Releases OmniParseBench: An Open OCR Benchmark With 16,288 Pass/Fail Tests to Audit OCR Parsers]</a></h4>
-
-  <p style="margin-bottom:14px;line-height:1.85;">Datalab 推出了包含 1.6 万余项单元测试的开源 OCR 评估基准 OmniParseBench，旨在通过多维度离线可审计的标准帮助工程师精准评估不同文档解析器的实际表现。</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>详细内容</strong></p>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>规模与覆盖范围</strong>：OmniParseBench 包含基于 2,343 份文档（共 2,937 页）构建的 16,288 项“是/否”（通过/失败）单元测试，涵盖 92 种语言和 22 个测试套件，数据集和评估代码完全开源。</li>
-  </ul>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>评测机制与架构</strong>：基准不依赖大模型作为裁判，而是采用全开源代码进行纯离线评分（无需网络与 API 密钥）。最终得分为文本、表格和版面（Layout）三个家族维度的均值，涵盖内容存在性、阅读顺序、表格单元格邻接关系及排版类型等 5 种具体测试类型。</li>
-  </ul>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>多维度细粒度标签</strong>：每个测试参数均在结构、渲染、角色、文字书写系统（ISO 15924）和语言（ISO 639-3）等 5 个维度被打上标签，支持开发者按需筛选切片，并记录了每项测试答案的构建来源（如 JATS XML、PDF 文本层、人工校验等 10 种衍生方式）。</li>
-  </ul>
-
-  <ul style="margin:8px 0 16px 0;padding-left:24px;">
-    <li style="margin-bottom:6px;line-height:1.7;"><strong>首发评测结果</strong>：在各主流解析器中，Gemini 3.8 Flash 以 92.9 的总分位列第一，Datalab 自研的高精度解析器以 92.7 分居次席；Claude Sonnet 5.5 在文本和表格上取得最高分，但因版面得分受限总分为 88.7；传统 OCR 工具 Tesseract 则表现垫底。</li>
-  </ul>
-
-  <p style="margin-bottom:14px;line-height:1.85;">亮点：摒弃了大模型作为裁判的主观性与不可控性，OmniParseBench 采用统一的离线单元测试指标和 5 维细粒度标签切片，让开发者能精确评估“哪种解析器最适合我手头的特定文档”。</p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><strong>资讯地址</strong></p>
-
-  <p style="margin-bottom:14px;line-height:1.85;"><a href="https://www.marktechpost.com/2026/10/14/datalab-omniparsebench-open-ocr-document-parsing-benchmark/" style="color:#3182ce;text-decoration:none;">https://www.marktechpost.com/2026/10/14/datalab-omniparsebench-open-ocr-document-parsing-benchmark/</a></p>
 
 
   <h2 style="margin-top:36px;margin-bottom:14px;font-size:1.5em;color:#1a202c;line-height:1.3;border-bottom:2px solid #4299e1;padding-bottom:6px;">往期推荐</h2>
