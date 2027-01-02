@@ -13,6 +13,13 @@
 
 [AIToBox NewsWeekly](https://newsweekly.aitobox.com)
 
+## 2027
+
+**一月**
+
+- 20270102期：[Anthropic 从 Mac 和 Windows 的 Claude 桌面应用中移除间谍软件式键盘记录器[Anthropic Removes Spyware Keylogger From Claude Desktop App, for Both Mac and Windows, After It Was Discovered]](docs/AIToBoxWeeklyNews_20270102.md)
+
+
 ## 2026
 
 **十二月**
